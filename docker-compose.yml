@@ -1,0 +1,46 @@
+# ============================================================
+# DataPulse — Docker Compose
+#
+# Pipeline:
+#   1. spark-processor   — legge data/input/sales.csv
+#                          scrive aggregazioni in data/output/
+#   2. flask-dashboard   — serve la dashboard su :5001
+#                          legge i JSON da data/output/
+#
+# Il volume ./data è condiviso tra i due servizi:
+# è il "message bus" fisico della pipeline.
+# ============================================================
+
+services:
+
+  spark-processor:
+    build:
+      context: ./spark-processor
+      dockerfile: Dockerfile
+    container_name: datapulse-spark
+    volumes:
+      # Monta la cartella dati locale dentro il container.
+      # Spark legge da /app/data/input e scrive in /app/data/output.
+      - ./data:/app/data
+    # Nessuna porta esposta: il processor è un job batch one-shot,
+    # non un servizio HTTP.
+
+  flask-dashboard:
+    build:
+      context: ./flask-dashboard
+      dockerfile: Dockerfile
+    container_name: datapulse-flask
+    ports:
+      - "5001:5001"
+    volumes:
+      # Stessa cartella dati montata anche qui:
+      # Flask legge i JSON scritti da Spark.
+      - ./data:/app/data
+    depends_on:
+      # Docker Compose aspetta che spark-processor parta prima di Flask.
+      # NOTA: depends_on garantisce l'ordine di avvio dei container,
+      # non il completamento del job Spark. Flask gestisce il caso
+      # "file non ancora pronti" via /api/data → pipeline_ready: false.
+      - spark-processor
+    environment:
+      - OUTPUT_DIR=/app/data/output

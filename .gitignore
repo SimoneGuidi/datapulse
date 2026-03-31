@@ -1,0 +1,6 @@
+target/
+*.class
+.env
+.DS_Store
+data/output/
+project/target/

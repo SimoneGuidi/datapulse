@@ -1,0 +1,1201 @@
+order_id,date,product,category,quantity,unit_price,region,seller
+21,2024-01-01,Lenovo Tab P12 Pro,Tablet,1,1228.1,Estero,S. Ricci
+230,2024-01-01,Samsung Galaxy Tab S9,Tablet,2,486.31,Centro,C. Gallo
+414,2024-01-01,Razer DeathAdder V3,Accessori,1,280.66,Nord,S. Ricci
+483,2024-01-01,Razer DeathAdder V3,Accessori,3,311.92,Sud,A. Ferrari
+732,2024-01-01,BenQ PD3220U,Monitor,1,425.26,Nord,F. Marino
+1165,2024-01-01,Belkin USB-C Hub,Accessori,2,82.61,Nord,D. Bruno
+48,2024-01-02,Samsung Galaxy S24,Smartphone,2,687.15,Centro,C. Gallo
+113,2024-01-02,Sony Xperia 1 V,Smartphone,2,719.39,Nord,S. Ricci
+575,2024-01-02,Nothing Phone 2,Smartphone,2,1278.9,Sud,F. Marino
+894,2024-01-02,Sony Xperia 1 V,Smartphone,3,929.27,Sud,F. Marino
+294,2024-01-03,Keychron K2 Keyboard,Accessori,1,374.31,Estero,D. Bruno
+580,2024-01-03,iPad Pro 12.9,Tablet,2,731.81,Sud,C. Gallo
+929,2024-01-03,iPhone 15 Pro,Smartphone,1,916.72,Centro,M. Rossi
+4,2024-01-04,Samsung Odyssey G7,Monitor,2,572.24,Nord,F. Marino
+367,2024-01-04,Samsung T7 SSD,Accessori,3,163.36,Estero,D. Bruno
+395,2024-01-05,Samsung Galaxy S24,Smartphone,3,1459.21,Sud,D. Bruno
+418,2024-01-05,Lenovo ThinkPad X1,Laptop,3,2972.94,Sud,A. Ferrari
+379,2024-01-06,Dell XPS 15,Laptop,1,1940.36,Sud,P. Conti
+617,2024-01-06,Amazon Fire HD 10,Tablet,1,340.77,Sud,E. Greco
+756,2024-01-06,Huawei MatePad Pro,Tablet,1,603.78,Nord,C. Gallo
+817,2024-01-06,Huawei MatePad Pro,Tablet,1,1089.2,Nord,C. Gallo
+363,2024-01-07,OnePlus 12,Smartphone,2,1196.33,Sud,G. Colombo
+461,2024-01-07,Microsoft Surface Laptop 5,Laptop,5,1086.57,Estero,F. Marino
+565,2024-01-07,ViewSonic VP2768a,Monitor,1,955.44,Centro,G. Colombo
+719,2024-01-07,Microsoft Surface Laptop 5,Laptop,2,1645.56,Estero,G. Colombo
+738,2024-01-07,Anker PowerBank 26800,Accessori,2,371.79,Estero,D. Bruno
+877,2024-01-07,Nothing Phone 2,Smartphone,1,1145.34,Estero,M. Rossi
+33,2024-01-08,Anker PowerBank 26800,Accessori,1,203.54,Nord,E. Greco
+105,2024-01-08,Samsung Odyssey G7,Monitor,1,1174.58,Sud,A. Ferrari
+128,2024-01-08,iPad Pro 12.9,Tablet,1,1140.41,Nord,L. Bianchi
+430,2024-01-08,iPhone 15 Pro,Smartphone,4,1442.55,Sud,S. Ricci
+767,2024-01-08,Nothing Phone 2,Smartphone,1,894.07,Nord,G. Colombo
+788,2024-01-08,Razer DeathAdder V3,Accessori,1,274.11,Nord,G. Colombo
+904,2024-01-08,MacBook Pro 14,Laptop,3,2604.63,Nord,P. Conti
+100,2024-01-09,Dell XPS 15,Laptop,1,1334.27,Centro,F. Marino
+337,2024-01-09,Xiaomi 14 Pro,Smartphone,2,858.34,Nord,F. Marino
+344,2024-01-09,ASUS ZenBook 14,Laptop,1,835.8,Centro,C. Gallo
+546,2024-01-10,Acer Swift 5,Laptop,5,1263.62,Nord,C. Gallo
+772,2024-01-10,Sony Xperia 1 V,Smartphone,1,1476.77,Sud,L. Bianchi
+270,2024-01-12,HP Spectre x360,Laptop,1,2925.71,Nord,F. Marino
+384,2024-01-12,Apple AirPods Pro,Accessori,2,81.45,Estero,G. Colombo
+463,2024-01-12,Anker PowerBank 26800,Accessori,3,187.5,Nord,F. Marino
+119,2024-01-14,Acer Swift 5,Laptop,3,2064.44,Estero,S. Ricci
+362,2024-01-14,ASUS ZenBook 14,Laptop,1,2114.7,Nord,E. Greco
+1076,2024-01-14,Sony Xperia 1 V,Smartphone,1,809.91,Estero,L. Bianchi
+1097,2024-01-14,Acer Swift 5,Laptop,1,1330.92,Estero,C. Gallo
+97,2024-01-15,Google Pixel 8,Smartphone,1,632.33,Centro,F. Marino
+989,2024-01-15,Microsoft Surface Laptop 5,Laptop,2,1409.23,Sud,F. Marino
+1161,2024-01-15,Samsung Galaxy S24,Smartphone,3,419.49,Sud,P. Conti
+397,2024-01-16,Samsung Odyssey G7,Monitor,1,510.11,Sud,A. Ferrari
+283,2024-01-17,Huawei MatePad Pro,Tablet,1,317.94,Nord,A. Ferrari
+490,2024-01-18,Google Pixel 8,Smartphone,1,514.2,Nord,E. Greco
+720,2024-01-18,Acer Swift 5,Laptop,2,1945.51,Estero,D. Bruno
+1042,2024-01-18,Logitech MX Master 3,Accessori,2,318.75,Nord,C. Gallo
+1046,2024-01-18,iPhone 15 Pro,Smartphone,3,1433.54,Sud,E. Greco
+236,2024-01-19,iPhone 15 Pro,Smartphone,2,1373.37,Nord,S. Ricci
+899,2024-01-19,Acer Swift 5,Laptop,5,1323.67,Sud,C. Gallo
+901,2024-01-19,Google Pixel 8,Smartphone,2,446.1,Nord,C. Gallo
+1124,2024-01-19,ViewSonic VP2768a,Monitor,1,794.83,Estero,C. Gallo
+510,2024-01-20,HP Spectre x360,Laptop,1,2138.04,Centro,M. Rossi
+611,2024-01-20,MacBook Pro 14,Laptop,1,1353.2,Nord,G. Colombo
+598,2024-01-21,Xiaomi 14 Pro,Smartphone,1,576.02,Estero,M. Rossi
+605,2024-01-21,Dell UltraSharp 27,Monitor,1,1005.4,Nord,S. Ricci
+938,2024-01-21,Samsung Galaxy S24,Smartphone,2,1174.36,Sud,G. Colombo
+995,2024-01-21,HP Spectre x360,Laptop,1,1422.95,Centro,S. Ricci
+1072,2024-01-21,Sony Xperia 1 V,Smartphone,2,902.54,Nord,A. Ferrari
+193,2024-01-22,OnePlus 12,Smartphone,4,1347.32,Sud,P. Conti
+351,2024-01-22,Microsoft Surface Laptop 5,Laptop,2,2045.93,Nord,L. Bianchi
+1146,2024-01-23,Xiaomi 14 Pro,Smartphone,1,896.61,Nord,E. Greco
+190,2024-01-24,ASUS ZenBook 14,Laptop,1,1248.73,Estero,A. Ferrari
+636,2024-01-24,Acer Swift 5,Laptop,1,2347.22,Sud,S. Ricci
+831,2024-01-24,Microsoft Surface Laptop 5,Laptop,2,1486.46,Sud,S. Ricci
+908,2024-01-24,Microsoft Surface Pro 9,Tablet,1,572.89,Centro,A. Ferrari
+1013,2024-01-24,Lenovo ThinkPad X1,Laptop,1,2431.53,Nord,F. Marino
+1089,2024-01-24,Amazon Fire HD 10,Tablet,1,393.48,Centro,P. Conti
+271,2024-01-25,HP Spectre x360,Laptop,2,2653.27,Centro,S. Ricci
+549,2024-01-25,ASUS ProArt 32,Monitor,1,366.42,Nord,A. Ferrari
+37,2024-01-26,Amazon Fire HD 10,Tablet,3,830.13,Nord,C. Gallo
+569,2024-01-26,Amazon Fire HD 10,Tablet,2,702.28,Nord,D. Bruno
+1055,2024-01-26,OnePlus 12,Smartphone,2,563.18,Estero,A. Ferrari
+126,2024-01-27,ASUS ZenBook 14,Laptop,1,1432.66,Estero,D. Bruno
+181,2024-01-27,Belkin USB-C Hub,Accessori,1,238.61,Nord,D. Bruno
+221,2024-01-27,Microsoft Surface Pro 9,Tablet,2,401.59,Estero,L. Bianchi
+331,2024-01-27,Sony Xperia 1 V,Smartphone,2,442.5,Nord,P. Conti
+416,2024-01-27,Google Pixel 8,Smartphone,2,1229.76,Sud,L. Bianchi
+1159,2024-01-27,Microsoft Surface Laptop 5,Laptop,2,1319.28,Sud,C. Gallo
+224,2024-01-28,Google Pixel 8,Smartphone,1,1492.98,Sud,M. Rossi
+493,2024-01-28,Dell XPS 15,Laptop,5,1699.42,Sud,C. Gallo
+590,2024-01-28,Samsung Odyssey G7,Monitor,1,995.26,Estero,S. Ricci
+875,2024-01-28,iPad Pro 12.9,Tablet,1,763.01,Sud,D. Bruno
+1152,2024-01-28,Anker PowerBank 26800,Accessori,2,210.0,Nord,C. Gallo
+1034,2024-01-29,Apple AirPods Pro,Accessori,1,132.23,Nord,E. Greco
+471,2024-01-30,Sony WH-1000XM5,Accessori,1,310.4,Estero,A. Ferrari
+517,2024-01-30,HP Spectre x360,Laptop,1,1591.83,Nord,F. Marino
+812,2024-01-30,Acer Swift 5,Laptop,5,1962.68,Nord,P. Conti
+1200,2024-01-30,Microsoft Surface Laptop 5,Laptop,3,2688.14,Sud,G. Colombo
+34,2024-01-31,MacBook Pro 14,Laptop,5,1382.45,Centro,D. Bruno
+854,2024-02-01,Xiaomi 14 Pro,Smartphone,4,399.93,Sud,F. Marino
+16,2024-02-02,Xiaomi 14 Pro,Smartphone,5,981.03,Estero,M. Rossi
+26,2024-02-02,Xiaomi 14 Pro,Smartphone,2,1046.28,Nord,M. Rossi
+12,2024-02-03,ASUS ZenBook 14,Laptop,3,1491.29,Centro,E. Greco
+209,2024-02-03,Xiaomi 14 Pro,Smartphone,2,711.56,Centro,P. Conti
+789,2024-02-03,HP Spectre x360,Laptop,3,1876.87,Nord,D. Bruno
+179,2024-02-04,MacBook Pro 14,Laptop,1,1011.44,Centro,A. Ferrari
+771,2024-02-04,Google Pixel 8,Smartphone,2,1403.16,Sud,L. Bianchi
+782,2024-02-04,Huawei MatePad Pro,Tablet,1,616.6,Estero,M. Rossi
+315,2024-02-05,Sony WH-1000XM5,Accessori,1,174.37,Centro,E. Greco
+421,2024-02-05,iPad Pro 12.9,Tablet,2,463.12,Sud,G. Colombo
+623,2024-02-05,Samsung T7 SSD,Accessori,1,143.77,Centro,P. Conti
+713,2024-02-05,Lenovo ThinkPad X1,Laptop,1,1800.75,Sud,P. Conti
+849,2024-02-05,Huawei MatePad Pro,Tablet,3,1070.34,Sud,D. Bruno
+1123,2024-02-05,Lenovo ThinkPad X1,Laptop,1,2498.22,Sud,E. Greco
+1080,2024-02-06,Amazon Fire HD 10,Tablet,1,697.86,Nord,E. Greco
+375,2024-02-07,Xiaomi 14 Pro,Smartphone,1,839.89,Sud,E. Greco
+887,2024-02-07,iPhone 15 Pro,Smartphone,1,764.92,Nord,S. Ricci
+922,2024-02-07,OnePlus 12,Smartphone,1,878.45,Nord,P. Conti
+32,2024-02-08,Nothing Phone 2,Smartphone,3,506.7,Centro,C. Gallo
+408,2024-02-08,iPad Pro 12.9,Tablet,1,1048.8,Centro,F. Marino
+453,2024-02-08,iPad Pro 12.9,Tablet,1,1263.22,Nord,S. Ricci
+986,2024-02-09,HP Spectre x360,Laptop,2,892.54,Nord,C. Gallo
+697,2024-02-10,Dell XPS 15,Laptop,1,2235.63,Centro,P. Conti
+786,2024-02-10,ASUS ProArt 32,Monitor,1,1052.83,Sud,F. Marino
+38,2024-02-11,Apple AirPods Pro,Accessori,2,275.58,Nord,L. Bianchi
+262,2024-02-11,Acer Swift 5,Laptop,2,1381.24,Nord,P. Conti
+500,2024-02-13,BenQ PD3220U,Monitor,1,967.63,Nord,M. Rossi
+645,2024-02-13,ASUS ZenBook 14,Laptop,5,2707.07,Nord,E. Greco
+760,2024-02-13,OnePlus 12,Smartphone,2,542.41,Nord,C. Gallo
+2,2024-02-14,iPad Pro 12.9,Tablet,1,517.64,Sud,M. Rossi
+506,2024-02-14,OnePlus 12,Smartphone,2,1341.29,Sud,M. Rossi
+944,2024-02-14,Dell XPS 15,Laptop,1,2903.58,Nord,S. Ricci
+707,2024-02-15,Google Pixel 8,Smartphone,1,570.29,Nord,C. Gallo
+911,2024-02-15,BenQ PD3220U,Monitor,3,644.41,Estero,D. Bruno
+1081,2024-02-15,Dell XPS 15,Laptop,1,2513.88,Nord,A. Ferrari
+15,2024-02-16,LG UltraWide 34,Monitor,1,400.98,Centro,P. Conti
+223,2024-02-16,Anker PowerBank 26800,Accessori,3,355.16,Estero,E. Greco
+662,2024-02-16,Sony WH-1000XM5,Accessori,4,184.44,Nord,G. Colombo
+796,2024-02-16,LG UltraWide 34,Monitor,1,805.18,Estero,C. Gallo
+799,2024-02-16,HP Spectre x360,Laptop,2,986.67,Centro,C. Gallo
+451,2024-02-17,Dell XPS 15,Laptop,3,1942.47,Centro,F. Marino
+883,2024-02-17,ASUS ZenBook 14,Laptop,2,2637.01,Estero,L. Bianchi
+1022,2024-02-17,BenQ PD3220U,Monitor,1,569.0,Nord,C. Gallo
+558,2024-02-18,Logitech MX Master 3,Accessori,1,71.59,Centro,F. Marino
+383,2024-02-19,Sony Xperia 1 V,Smartphone,1,472.89,Nord,L. Bianchi
+878,2024-02-19,Samsung T7 SSD,Accessori,4,183.08,Estero,S. Ricci
+979,2024-02-19,Microsoft Surface Pro 9,Tablet,3,311.9,Sud,F. Marino
+988,2024-02-19,BenQ PD3220U,Monitor,1,1105.12,Nord,F. Marino
+356,2024-02-20,Nothing Phone 2,Smartphone,1,1064.69,Centro,P. Conti
+413,2024-02-20,Lenovo Tab P12 Pro,Tablet,1,1228.43,Nord,D. Bruno
+653,2024-02-20,Google Pixel 8,Smartphone,1,654.76,Estero,S. Ricci
+691,2024-02-20,LG UltraWide 34,Monitor,1,490.58,Estero,L. Bianchi
+829,2024-02-20,Keychron K2 Keyboard,Accessori,1,32.89,Sud,C. Gallo
+992,2024-02-20,Sony WH-1000XM5,Accessori,1,242.96,Sud,L. Bianchi
+1004,2024-02-20,LG UltraWide 34,Monitor,1,274.41,Nord,P. Conti
+472,2024-02-21,Dell XPS 15,Laptop,1,2594.83,Estero,M. Rossi
+685,2024-02-21,Xiaomi 14 Pro,Smartphone,3,604.87,Nord,S. Ricci
+688,2024-02-21,Samsung Odyssey G7,Monitor,2,1062.49,Nord,A. Ferrari
+5,2024-02-22,MacBook Pro 14,Laptop,1,1555.7,Nord,M. Rossi
+206,2024-02-22,Samsung T7 SSD,Accessori,5,51.05,Centro,M. Rossi
+361,2024-02-22,Dell XPS 15,Laptop,1,2024.37,Sud,L. Bianchi
+400,2024-02-22,ViewSonic VP2768a,Monitor,2,531.82,Estero,D. Bruno
+543,2024-02-22,Xiaomi 14 Pro,Smartphone,1,470.82,Nord,S. Ricci
+592,2024-02-22,Huawei MatePad Pro,Tablet,2,1163.84,Centro,C. Gallo
+1192,2024-02-22,BenQ PD3220U,Monitor,1,1056.43,Sud,P. Conti
+562,2024-02-23,Xiaomi 14 Pro,Smartphone,1,1024.84,Sud,P. Conti
+1136,2024-02-23,Xiaomi 14 Pro,Smartphone,1,1255.4,Sud,A. Ferrari
+148,2024-02-24,ASUS ZenBook 14,Laptop,1,1449.92,Centro,M. Rossi
+346,2024-02-24,Keychron K2 Keyboard,Accessori,1,254.52,Nord,F. Marino
+577,2024-02-24,Samsung Galaxy S24,Smartphone,1,1422.24,Sud,D. Bruno
+1115,2024-02-24,BenQ PD3220U,Monitor,2,1149.01,Estero,M. Rossi
+292,2024-02-25,Amazon Fire HD 10,Tablet,1,349.77,Estero,G. Colombo
+377,2024-02-25,ViewSonic VP2768a,Monitor,2,407.02,Centro,P. Conti
+627,2024-02-25,ASUS ZenBook 14,Laptop,1,1416.36,Estero,C. Gallo
+889,2024-02-25,Microsoft Surface Laptop 5,Laptop,1,2149.73,Nord,D. Bruno
+735,2024-02-26,Acer Swift 5,Laptop,1,2636.43,Nord,M. Rossi
+855,2024-02-26,Logitech MX Master 3,Accessori,1,285.84,Sud,F. Marino
+921,2024-02-26,iPhone 15 Pro,Smartphone,1,852.86,Nord,G. Colombo
+18,2024-02-27,Samsung Galaxy S24,Smartphone,1,1448.2,Estero,S. Ricci
+310,2024-02-27,ASUS ZenBook 14,Laptop,3,1243.74,Sud,A. Ferrari
+723,2024-02-27,HP Spectre x360,Laptop,1,1167.19,Nord,L. Bianchi
+763,2024-02-27,ASUS ProArt 32,Monitor,1,429.97,Nord,M. Rossi
+766,2024-02-27,Samsung Odyssey G7,Monitor,4,1129.39,Estero,S. Ricci
+945,2024-02-27,ASUS ProArt 32,Monitor,1,443.04,Estero,M. Rossi
+1036,2024-02-27,Amazon Fire HD 10,Tablet,4,820.96,Estero,C. Gallo
+171,2024-02-28,ASUS ProArt 32,Monitor,1,592.94,Sud,D. Bruno
+189,2024-02-28,iPhone 15 Pro,Smartphone,1,1145.33,Sud,S. Ricci
+560,2024-02-28,OnePlus 12,Smartphone,1,823.29,Estero,E. Greco
+604,2024-02-28,ASUS ProArt 32,Monitor,1,859.15,Estero,G. Colombo
+1016,2024-02-28,iPhone 15 Pro,Smartphone,1,440.12,Centro,E. Greco
+1156,2024-02-28,Keychron K2 Keyboard,Accessori,1,88.41,Centro,A. Ferrari
+58,2024-02-29,Belkin USB-C Hub,Accessori,1,384.76,Nord,L. Bianchi
+161,2024-02-29,ASUS ZenBook 14,Laptop,1,1797.02,Centro,C. Gallo
+435,2024-02-29,Xiaomi 14 Pro,Smartphone,1,1131.69,Centro,A. Ferrari
+497,2024-02-29,OnePlus 12,Smartphone,1,1383.37,Nord,C. Gallo
+674,2024-02-29,OnePlus 12,Smartphone,2,1492.62,Centro,G. Colombo
+830,2024-02-29,MacBook Pro 14,Laptop,2,2106.43,Nord,D. Bruno
+1067,2024-02-29,Samsung Galaxy S24,Smartphone,1,1469.71,Nord,F. Marino
+249,2024-03-01,Google Pixel 8,Smartphone,2,635.03,Centro,D. Bruno
+438,2024-03-01,LG UltraWide 34,Monitor,1,656.86,Sud,S. Ricci
+552,2024-03-01,Nothing Phone 2,Smartphone,1,617.51,Nord,S. Ricci
+1057,2024-03-01,Dell XPS 15,Laptop,1,2695.26,Centro,S. Ricci
+436,2024-03-02,Dell XPS 15,Laptop,2,1159.43,Estero,C. Gallo
+1082,2024-03-02,Nothing Phone 2,Smartphone,1,1285.99,Nord,P. Conti
+72,2024-03-03,Nothing Phone 2,Smartphone,1,983.25,Sud,F. Marino
+127,2024-03-03,Acer Swift 5,Laptop,2,1325.45,Nord,C. Gallo
+464,2024-03-03,HP Spectre x360,Laptop,1,2832.09,Sud,E. Greco
+942,2024-03-03,Xiaomi 14 Pro,Smartphone,2,985.14,Nord,P. Conti
+579,2024-03-04,ASUS ProArt 32,Monitor,1,808.85,Sud,D. Bruno
+994,2024-03-04,Xiaomi 14 Pro,Smartphone,1,1237.5,Centro,C. Gallo
+1073,2024-03-04,Samsung Galaxy S24,Smartphone,3,597.72,Nord,C. Gallo
+175,2024-03-05,Sony Xperia 1 V,Smartphone,2,1182.37,Sud,P. Conti
+1129,2024-03-05,Amazon Fire HD 10,Tablet,1,391.82,Sud,C. Gallo
+275,2024-03-06,Razer DeathAdder V3,Accessori,1,393.98,Sud,F. Marino
+1191,2024-03-06,Microsoft Surface Laptop 5,Laptop,1,1462.24,Centro,L. Bianchi
+211,2024-03-07,iPad Pro 12.9,Tablet,1,675.68,Centro,A. Ferrari
+254,2024-03-07,iPad Pro 12.9,Tablet,1,697.16,Centro,D. Bruno
+412,2024-03-07,Lenovo Tab P12 Pro,Tablet,2,1193.15,Centro,M. Rossi
+836,2024-03-07,Acer Swift 5,Laptop,1,1642.92,Nord,E. Greco
+1109,2024-03-07,Dell XPS 15,Laptop,2,1020.99,Sud,D. Bruno
+41,2024-03-08,Dell UltraSharp 27,Monitor,1,1131.57,Estero,M. Rossi
+43,2024-03-08,Apple AirPods Pro,Accessori,3,159.42,Nord,C. Gallo
+154,2024-03-08,Dell UltraSharp 27,Monitor,1,1116.81,Estero,S. Ricci
+803,2024-03-08,Logitech MX Master 3,Accessori,2,115.18,Sud,D. Bruno
+1083,2024-03-08,iPhone 15 Pro,Smartphone,3,962.92,Sud,E. Greco
+858,2024-03-09,Acer Swift 5,Laptop,1,2385.95,Sud,E. Greco
+705,2024-03-10,Keychron K2 Keyboard,Accessori,2,192.49,Centro,P. Conti
+708,2024-03-10,OnePlus 12,Smartphone,1,1155.55,Sud,D. Bruno
+781,2024-03-10,Nothing Phone 2,Smartphone,1,1425.33,Estero,F. Marino
+797,2024-03-10,Google Pixel 8,Smartphone,1,595.77,Sud,G. Colombo
+859,2024-03-10,Acer Swift 5,Laptop,3,2691.34,Estero,P. Conti
+939,2024-03-11,Anker PowerBank 26800,Accessori,1,265.63,Centro,P. Conti
+1121,2024-03-11,Razer DeathAdder V3,Accessori,3,360.26,Estero,C. Gallo
+253,2024-03-12,HP Spectre x360,Laptop,1,2017.85,Sud,C. Gallo
+355,2024-03-12,ViewSonic VP2768a,Monitor,2,724.75,Estero,M. Rossi
+374,2024-03-12,Samsung Galaxy Tab S9,Tablet,1,453.14,Sud,E. Greco
+403,2024-03-12,Samsung Odyssey G7,Monitor,3,790.57,Sud,P. Conti
+423,2024-03-12,BenQ PD3220U,Monitor,2,582.96,Sud,A. Ferrari
+966,2024-03-12,Apple AirPods Pro,Accessori,1,134.23,Estero,C. Gallo
+116,2024-03-13,Dell XPS 15,Laptop,2,2108.1,Estero,S. Ricci
+156,2024-03-13,Samsung Odyssey G7,Monitor,3,937.01,Estero,C. Gallo
+382,2024-03-13,Google Pixel 8,Smartphone,1,626.55,Sud,D. Bruno
+485,2024-03-13,iPhone 15 Pro,Smartphone,1,1479.62,Nord,L. Bianchi
+145,2024-03-14,Acer Swift 5,Laptop,1,1360.72,Nord,D. Bruno
+245,2024-03-14,Sony WH-1000XM5,Accessori,1,44.55,Centro,F. Marino
+276,2024-03-14,ASUS ZenBook 14,Laptop,1,887.56,Nord,F. Marino
+290,2024-03-15,Google Pixel 8,Smartphone,4,485.93,Estero,S. Ricci
+365,2024-03-15,HP Spectre x360,Laptop,1,1458.45,Centro,F. Marino
+591,2024-03-15,Belkin USB-C Hub,Accessori,1,224.65,Sud,D. Bruno
+956,2024-03-15,Samsung T7 SSD,Accessori,1,387.66,Sud,C. Gallo
+1041,2024-03-15,Sony Xperia 1 V,Smartphone,1,737.99,Centro,P. Conti
+759,2024-03-16,MacBook Pro 14,Laptop,1,2438.69,Sud,S. Ricci
+851,2024-03-16,ASUS ProArt 32,Monitor,1,619.48,Sud,G. Colombo
+951,2024-03-16,OnePlus 12,Smartphone,4,1079.49,Nord,C. Gallo
+210,2024-03-17,Xiaomi 14 Pro,Smartphone,2,1407.42,Nord,E. Greco
+567,2024-03-17,Logitech MX Master 3,Accessori,1,374.06,Sud,D. Bruno
+649,2024-03-17,Samsung Galaxy Tab S9,Tablet,1,913.75,Nord,C. Gallo
+784,2024-03-18,LG UltraWide 34,Monitor,1,273.89,Estero,P. Conti
+495,2024-03-19,MacBook Pro 14,Laptop,1,1447.01,Centro,P. Conti
+624,2024-03-19,Microsoft Surface Pro 9,Tablet,3,1257.66,Nord,F. Marino
+1099,2024-03-19,ASUS ProArt 32,Monitor,4,696.91,Estero,P. Conti
+725,2024-03-20,iPhone 15 Pro,Smartphone,1,948.91,Centro,F. Marino
+265,2024-03-21,OnePlus 12,Smartphone,1,773.21,Nord,F. Marino
+74,2024-03-22,ASUS ProArt 32,Monitor,1,963.19,Estero,S. Ricci
+415,2024-03-22,Belkin USB-C Hub,Accessori,1,155.97,Nord,A. Ferrari
+491,2024-03-23,BenQ PD3220U,Monitor,4,1178.14,Nord,P. Conti
+731,2024-03-23,Dell XPS 15,Laptop,1,2601.72,Sud,D. Bruno
+953,2024-03-23,MacBook Pro 14,Laptop,5,2062.96,Sud,F. Marino
+990,2024-03-23,Anker PowerBank 26800,Accessori,1,44.97,Estero,M. Rossi
+53,2024-03-24,Keychron K2 Keyboard,Accessori,3,28.42,Centro,F. Marino
+89,2024-03-24,Apple AirPods Pro,Accessori,2,371.98,Sud,E. Greco
+456,2024-03-25,Google Pixel 8,Smartphone,1,988.52,Estero,G. Colombo
+824,2024-03-25,Lenovo Tab P12 Pro,Tablet,1,415.84,Centro,S. Ricci
+394,2024-03-26,Samsung Galaxy S24,Smartphone,1,1325.18,Centro,F. Marino
+440,2024-03-26,Google Pixel 8,Smartphone,2,1382.7,Centro,L. Bianchi
+608,2024-03-26,Logitech MX Master 3,Accessori,2,99.1,Centro,G. Colombo
+647,2024-03-26,Dell UltraSharp 27,Monitor,4,815.71,Nord,E. Greco
+696,2024-03-26,Microsoft Surface Pro 9,Tablet,1,911.31,Sud,L. Bianchi
+539,2024-03-27,Samsung Galaxy Tab S9,Tablet,1,1062.57,Nord,P. Conti
+547,2024-03-27,Acer Swift 5,Laptop,2,881.2,Estero,S. Ricci
+1164,2024-03-27,BenQ PD3220U,Monitor,4,1162.28,Sud,M. Rossi
+144,2024-03-28,ASUS ZenBook 14,Laptop,3,2162.36,Nord,P. Conti
+770,2024-03-28,Dell XPS 15,Laptop,2,2158.52,Nord,M. Rossi
+905,2024-03-28,Apple AirPods Pro,Accessori,3,59.41,Sud,P. Conti
+926,2024-03-28,Amazon Fire HD 10,Tablet,3,385.47,Estero,D. Bruno
+950,2024-03-28,Samsung Odyssey G7,Monitor,1,1171.19,Centro,M. Rossi
+199,2024-03-29,Huawei MatePad Pro,Tablet,1,1250.29,Centro,D. Bruno
+984,2024-03-29,LG UltraWide 34,Monitor,2,361.67,Nord,A. Ferrari
+557,2024-03-30,Belkin USB-C Hub,Accessori,1,276.17,Sud,L. Bianchi
+871,2024-03-30,Keychron K2 Keyboard,Accessori,2,159.51,Nord,G. Colombo
+1039,2024-03-30,Lenovo ThinkPad X1,Laptop,1,1358.47,Sud,D. Bruno
+1180,2024-03-30,Dell XPS 15,Laptop,2,1079.35,Estero,G. Colombo
+94,2024-03-31,ViewSonic VP2768a,Monitor,1,1016.79,Sud,D. Bruno
+581,2024-03-31,Samsung Odyssey G7,Monitor,2,370.96,Sud,P. Conti
+597,2024-03-31,Apple AirPods Pro,Accessori,1,85.04,Sud,E. Greco
+809,2024-03-31,Samsung T7 SSD,Accessori,4,54.39,Nord,F. Marino
+897,2024-03-31,Lenovo Tab P12 Pro,Tablet,2,597.87,Sud,L. Bianchi
+808,2024-04-01,Lenovo ThinkPad X1,Laptop,2,2320.33,Sud,C. Gallo
+837,2024-04-01,BenQ PD3220U,Monitor,2,904.62,Sud,F. Marino
+888,2024-04-01,OnePlus 12,Smartphone,5,619.74,Sud,D. Bruno
+1091,2024-04-01,ASUS ProArt 32,Monitor,1,644.44,Centro,F. Marino
+121,2024-04-02,Razer DeathAdder V3,Accessori,2,205.86,Nord,F. Marino
+184,2024-04-02,Nothing Phone 2,Smartphone,1,772.81,Nord,A. Ferrari
+372,2024-04-02,BenQ PD3220U,Monitor,1,939.85,Estero,G. Colombo
+993,2024-04-02,Razer DeathAdder V3,Accessori,1,214.42,Sud,F. Marino
+1153,2024-04-02,Belkin USB-C Hub,Accessori,2,112.21,Centro,P. Conti
+257,2024-04-03,Samsung Odyssey G7,Monitor,1,1114.18,Nord,L. Bianchi
+303,2024-04-04,Sony WH-1000XM5,Accessori,1,113.26,Nord,G. Colombo
+787,2024-04-04,Sony WH-1000XM5,Accessori,1,81.24,Nord,E. Greco
+885,2024-04-04,Keychron K2 Keyboard,Accessori,1,196.44,Estero,D. Bruno
+954,2024-04-04,Acer Swift 5,Laptop,1,1496.28,Nord,F. Marino
+298,2024-04-05,Belkin USB-C Hub,Accessori,3,22.52,Sud,L. Bianchi
+301,2024-04-05,Lenovo ThinkPad X1,Laptop,2,2048.12,Centro,A. Ferrari
+393,2024-04-05,Xiaomi 14 Pro,Smartphone,2,1108.79,Estero,C. Gallo
+1085,2024-04-05,OnePlus 12,Smartphone,1,963.68,Estero,G. Colombo
+426,2024-04-06,Dell UltraSharp 27,Monitor,2,993.61,Centro,G. Colombo
+527,2024-04-06,Microsoft Surface Laptop 5,Laptop,1,923.9,Estero,P. Conti
+857,2024-04-06,Microsoft Surface Pro 9,Tablet,3,453.27,Estero,A. Ferrari
+997,2024-04-06,Sony WH-1000XM5,Accessori,4,158.63,Nord,D. Bruno
+36,2024-04-07,iPhone 15 Pro,Smartphone,2,995.41,Centro,M. Rossi
+269,2024-04-07,ASUS ProArt 32,Monitor,5,692.47,Estero,D. Bruno
+530,2024-04-07,Sony Xperia 1 V,Smartphone,1,987.1,Centro,F. Marino
+578,2024-04-07,LG UltraWide 34,Monitor,2,293.18,Centro,P. Conti
+794,2024-04-07,OnePlus 12,Smartphone,3,1250.04,Nord,A. Ferrari
+828,2024-04-07,OnePlus 12,Smartphone,2,974.99,Centro,A. Ferrari
+1098,2024-04-07,Microsoft Surface Laptop 5,Laptop,1,1841.78,Nord,A. Ferrari
+214,2024-04-08,Dell XPS 15,Laptop,1,1449.74,Centro,C. Gallo
+728,2024-04-08,HP Spectre x360,Laptop,1,1095.41,Estero,D. Bruno
+1031,2024-04-08,Microsoft Surface Laptop 5,Laptop,3,1820.15,Sud,E. Greco
+1196,2024-04-09,Keychron K2 Keyboard,Accessori,2,116.39,Sud,P. Conti
+628,2024-04-10,Sony Xperia 1 V,Smartphone,1,481.94,Nord,C. Gallo
+761,2024-04-11,Sony Xperia 1 V,Smartphone,2,1016.28,Estero,C. Gallo
+1000,2024-04-11,Xiaomi 14 Pro,Smartphone,3,843.72,Nord,E. Greco
+250,2024-04-12,Microsoft Surface Laptop 5,Laptop,1,1178.84,Centro,L. Bianchi
+468,2024-04-12,Amazon Fire HD 10,Tablet,1,1293.09,Sud,M. Rossi
+541,2024-04-12,LG UltraWide 34,Monitor,3,968.01,Sud,M. Rossi
+736,2024-04-13,Dell XPS 15,Laptop,1,2055.23,Estero,D. Bruno
+827,2024-04-13,Sony WH-1000XM5,Accessori,1,322.63,Estero,A. Ferrari
+924,2024-04-13,iPhone 15 Pro,Smartphone,2,464.62,Nord,D. Bruno
+167,2024-04-15,Microsoft Surface Laptop 5,Laptop,2,2089.04,Estero,G. Colombo
+550,2024-04-15,ViewSonic VP2768a,Monitor,1,648.83,Nord,C. Gallo
+852,2024-04-15,Dell UltraSharp 27,Monitor,1,1003.63,Centro,E. Greco
+554,2024-04-16,ASUS ProArt 32,Monitor,1,251.6,Centro,L. Bianchi
+806,2024-04-16,Dell XPS 15,Laptop,1,1566.84,Nord,M. Rossi
+816,2024-04-16,ASUS ProArt 32,Monitor,1,566.1,Sud,G. Colombo
+402,2024-04-17,Samsung T7 SSD,Accessori,3,250.9,Sud,P. Conti
+642,2024-04-17,Huawei MatePad Pro,Tablet,3,321.45,Nord,P. Conti
+1178,2024-04-17,Microsoft Surface Laptop 5,Laptop,2,1043.08,Nord,C. Gallo
+333,2024-04-18,Apple AirPods Pro,Accessori,2,305.65,Estero,P. Conti
+504,2024-04-18,Keychron K2 Keyboard,Accessori,1,48.78,Centro,G. Colombo
+619,2024-04-18,Sony Xperia 1 V,Smartphone,3,555.7,Nord,P. Conti
+1093,2024-04-18,Acer Swift 5,Laptop,5,1369.5,Centro,E. Greco
+28,2024-04-19,Huawei MatePad Pro,Tablet,4,870.04,Sud,D. Bruno
+749,2024-04-19,Logitech MX Master 3,Accessori,2,377.47,Estero,C. Gallo
+1021,2024-04-19,iPhone 15 Pro,Smartphone,1,1029.87,Estero,P. Conti
+1138,2024-04-19,Google Pixel 8,Smartphone,2,842.03,Sud,E. Greco
+177,2024-04-20,Samsung Galaxy S24,Smartphone,1,1309.16,Sud,L. Bianchi
+186,2024-04-20,OnePlus 12,Smartphone,1,806.06,Centro,P. Conti
+227,2024-04-20,Razer DeathAdder V3,Accessori,1,128.48,Nord,M. Rossi
+927,2024-04-20,Lenovo Tab P12 Pro,Tablet,1,1029.02,Centro,G. Colombo
+314,2024-04-21,iPad Pro 12.9,Tablet,1,999.38,Sud,M. Rossi
+323,2024-04-21,LG UltraWide 34,Monitor,1,1192.81,Nord,P. Conti
+524,2024-04-21,Sony Xperia 1 V,Smartphone,1,1084.97,Sud,M. Rossi
+11,2024-04-22,LG UltraWide 34,Monitor,1,279.5,Nord,S. Ricci
+473,2024-04-22,Lenovo Tab P12 Pro,Tablet,1,1138.22,Estero,A. Ferrari
+906,2024-04-22,Dell XPS 15,Laptop,1,2584.35,Estero,E. Greco
+960,2024-04-22,iPhone 15 Pro,Smartphone,1,1067.97,Nord,C. Gallo
+307,2024-04-23,Dell XPS 15,Laptop,1,1799.95,Estero,F. Marino
+325,2024-04-23,Google Pixel 8,Smartphone,1,1442.37,Estero,A. Ferrari
+380,2024-04-23,OnePlus 12,Smartphone,1,1146.51,Centro,A. Ferrari
+521,2024-04-23,Huawei MatePad Pro,Tablet,1,950.59,Sud,M. Rossi
+961,2024-04-23,Dell UltraSharp 27,Monitor,1,328.41,Estero,L. Bianchi
+56,2024-04-24,Dell XPS 15,Laptop,1,1411.93,Nord,S. Ricci
+86,2024-04-24,ViewSonic VP2768a,Monitor,1,278.48,Nord,M. Rossi
+182,2024-04-24,Samsung T7 SSD,Accessori,3,158.67,Centro,P. Conti
+443,2024-04-24,OnePlus 12,Smartphone,3,750.93,Estero,P. Conti
+482,2024-04-24,Samsung Odyssey G7,Monitor,1,946.3,Nord,A. Ferrari
+110,2024-04-25,ASUS ProArt 32,Monitor,1,669.58,Estero,E. Greco
+183,2024-04-25,Logitech MX Master 3,Accessori,2,268.98,Centro,M. Rossi
+670,2024-04-25,Samsung Galaxy Tab S9,Tablet,1,702.96,Nord,A. Ferrari
+861,2024-04-25,ASUS ZenBook 14,Laptop,1,1894.95,Centro,C. Gallo
+141,2024-04-26,ASUS ProArt 32,Monitor,5,971.35,Centro,L. Bianchi
+358,2024-04-26,OnePlus 12,Smartphone,1,1146.66,Centro,L. Bianchi
+441,2024-04-26,LG UltraWide 34,Monitor,1,1068.78,Nord,D. Bruno
+513,2024-04-26,Acer Swift 5,Laptop,1,2615.81,Nord,E. Greco
+27,2024-04-27,MacBook Pro 14,Laptop,3,954.89,Nord,D. Bruno
+338,2024-04-27,Nothing Phone 2,Smartphone,1,1004.71,Estero,F. Marino
+652,2024-04-27,Sony WH-1000XM5,Accessori,2,163.87,Sud,P. Conti
+660,2024-04-27,Sony Xperia 1 V,Smartphone,4,509.31,Sud,F. Marino
+8,2024-04-29,Razer DeathAdder V3,Accessori,1,260.56,Sud,F. Marino
+455,2024-04-29,Dell XPS 15,Laptop,1,2493.32,Nord,L. Bianchi
+635,2024-04-29,Dell XPS 15,Laptop,1,2540.21,Sud,D. Bruno
+1177,2024-04-29,Samsung T7 SSD,Accessori,1,206.28,Centro,P. Conti
+502,2024-04-30,iPhone 15 Pro,Smartphone,1,1338.33,Nord,P. Conti
+1060,2024-04-30,Samsung Galaxy Tab S9,Tablet,1,983.27,Sud,M. Rossi
+1063,2024-04-30,Google Pixel 8,Smartphone,5,1432.25,Estero,P. Conti
+170,2024-05-01,iPad Pro 12.9,Tablet,1,351.4,Centro,C. Gallo
+474,2024-05-01,Huawei MatePad Pro,Tablet,2,1212.98,Nord,F. Marino
+874,2024-05-01,ViewSonic VP2768a,Monitor,2,449.31,Centro,F. Marino
+22,2024-05-02,ASUS ZenBook 14,Laptop,4,987.44,Sud,L. Bianchi
+228,2024-05-02,Nothing Phone 2,Smartphone,2,468.09,Estero,D. Bruno
+845,2024-05-02,Amazon Fire HD 10,Tablet,1,781.37,Nord,G. Colombo
+931,2024-05-03,Microsoft Surface Laptop 5,Laptop,1,2408.93,Estero,A. Ferrari
+1131,2024-05-03,Belkin USB-C Hub,Accessori,2,394.04,Nord,M. Rossi
+447,2024-05-04,Xiaomi 14 Pro,Smartphone,5,1496.57,Centro,C. Gallo
+1100,2024-05-04,ASUS ZenBook 14,Laptop,3,1660.81,Nord,L. Bianchi
+448,2024-05-05,HP Spectre x360,Laptop,1,1990.4,Centro,M. Rossi
+1119,2024-05-05,Sony WH-1000XM5,Accessori,1,210.91,Nord,F. Marino
+207,2024-05-06,ASUS ProArt 32,Monitor,1,828.32,Sud,S. Ricci
+424,2024-05-06,iPhone 15 Pro,Smartphone,1,1060.1,Centro,S. Ricci
+625,2024-05-06,ViewSonic VP2768a,Monitor,2,663.32,Estero,A. Ferrari
+762,2024-05-06,Lenovo ThinkPad X1,Laptop,2,1510.51,Estero,L. Bianchi
+790,2024-05-06,Nothing Phone 2,Smartphone,1,1207.86,Sud,F. Marino
+928,2024-05-06,Xiaomi 14 Pro,Smartphone,1,1419.23,Estero,P. Conti
+1015,2024-05-06,Lenovo ThinkPad X1,Laptop,2,2801.86,Nord,S. Ricci
+31,2024-05-07,ASUS ZenBook 14,Laptop,1,1727.14,Nord,G. Colombo
+248,2024-05-07,Logitech MX Master 3,Accessori,2,208.64,Sud,C. Gallo
+679,2024-05-07,Samsung T7 SSD,Accessori,1,59.54,Estero,D. Bruno
+366,2024-05-08,Sony WH-1000XM5,Accessori,2,93.31,Nord,S. Ricci
+595,2024-05-08,Microsoft Surface Laptop 5,Laptop,2,2713.26,Estero,F. Marino
+1037,2024-05-08,iPhone 15 Pro,Smartphone,1,533.5,Estero,F. Marino
+1188,2024-05-08,HP Spectre x360,Laptop,1,1548.76,Nord,F. Marino
+85,2024-05-09,Sony WH-1000XM5,Accessori,1,223.98,Estero,F. Marino
+124,2024-05-09,Nothing Phone 2,Smartphone,1,965.06,Estero,C. Gallo
+620,2024-05-09,Dell XPS 15,Laptop,2,2047.04,Nord,C. Gallo
+870,2024-05-09,Lenovo ThinkPad X1,Laptop,1,1364.3,Centro,P. Conti
+1090,2024-05-09,Xiaomi 14 Pro,Smartphone,1,952.79,Nord,D. Bruno
+191,2024-05-10,iPhone 15 Pro,Smartphone,1,1220.72,Nord,E. Greco
+339,2024-05-11,ASUS ProArt 32,Monitor,4,858.61,Sud,A. Ferrari
+556,2024-05-11,Lenovo Tab P12 Pro,Tablet,5,595.02,Sud,L. Bianchi
+672,2024-05-11,Belkin USB-C Hub,Accessori,2,386.1,Sud,G. Colombo
+529,2024-05-12,Razer DeathAdder V3,Accessori,1,32.42,Centro,P. Conti
+612,2024-05-12,OnePlus 12,Smartphone,2,875.33,Nord,L. Bianchi
+644,2024-05-12,Razer DeathAdder V3,Accessori,2,233.17,Nord,S. Ricci
+841,2024-05-12,Razer DeathAdder V3,Accessori,1,367.56,Nord,F. Marino
+890,2024-05-12,MacBook Pro 14,Laptop,1,2399.6,Centro,M. Rossi
+868,2024-05-13,HP Spectre x360,Laptop,2,2059.29,Centro,S. Ricci
+389,2024-05-14,ASUS ProArt 32,Monitor,1,856.15,Sud,P. Conti
+401,2024-05-14,Nothing Phone 2,Smartphone,1,1350.82,Nord,G. Colombo
+499,2024-05-14,Lenovo ThinkPad X1,Laptop,2,1131.49,Centro,L. Bianchi
+637,2024-05-14,Amazon Fire HD 10,Tablet,1,952.68,Sud,L. Bianchi
+494,2024-05-15,Dell UltraSharp 27,Monitor,1,296.15,Sud,D. Bruno
+751,2024-05-15,Xiaomi 14 Pro,Smartphone,1,680.87,Nord,P. Conti
+1139,2024-05-15,Huawei MatePad Pro,Tablet,1,739.08,Estero,D. Bruno
+347,2024-05-16,LG UltraWide 34,Monitor,1,634.73,Sud,G. Colombo
+785,2024-05-16,Amazon Fire HD 10,Tablet,1,531.18,Centro,F. Marino
+862,2024-05-17,Xiaomi 14 Pro,Smartphone,2,435.81,Nord,D. Bruno
+102,2024-05-18,Samsung Galaxy S24,Smartphone,1,610.84,Nord,C. Gallo
+551,2024-05-18,Huawei MatePad Pro,Tablet,1,1129.65,Nord,P. Conti
+46,2024-05-19,Samsung Galaxy S24,Smartphone,2,622.96,Centro,S. Ricci
+188,2024-05-19,OnePlus 12,Smartphone,1,885.25,Nord,C. Gallo
+976,2024-05-19,Sony Xperia 1 V,Smartphone,3,790.58,Nord,C. Gallo
+1074,2024-05-19,Huawei MatePad Pro,Tablet,2,882.55,Estero,C. Gallo
+1166,2024-05-19,Huawei MatePad Pro,Tablet,1,650.42,Centro,P. Conti
+1170,2024-05-19,Lenovo ThinkPad X1,Laptop,1,1810.56,Sud,M. Rossi
+202,2024-05-20,Microsoft Surface Pro 9,Tablet,1,609.41,Sud,M. Rossi
+583,2024-05-20,Google Pixel 8,Smartphone,5,897.13,Nord,E. Greco
+886,2024-05-21,ViewSonic VP2768a,Monitor,3,980.39,Nord,A. Ferrari
+916,2024-05-21,MacBook Pro 14,Laptop,2,2306.54,Estero,D. Bruno
+96,2024-05-22,Anker PowerBank 26800,Accessori,2,235.54,Centro,F. Marino
+1150,2024-05-22,Samsung Galaxy Tab S9,Tablet,2,870.99,Centro,S. Ricci
+98,2024-05-23,Belkin USB-C Hub,Accessori,2,215.32,Nord,G. Colombo
+371,2024-05-23,Razer DeathAdder V3,Accessori,1,373.19,Nord,C. Gallo
+466,2024-05-23,Samsung Galaxy S24,Smartphone,1,1080.09,Nord,S. Ricci
+682,2024-05-23,Nothing Phone 2,Smartphone,2,458.56,Centro,D. Bruno
+864,2024-05-23,iPhone 15 Pro,Smartphone,1,1070.08,Nord,L. Bianchi
+715,2024-05-24,Sony Xperia 1 V,Smartphone,1,408.02,Nord,M. Rossi
+843,2024-05-24,BenQ PD3220U,Monitor,2,731.55,Sud,L. Bianchi
+222,2024-05-25,Dell XPS 15,Laptop,1,2790.67,Nord,E. Greco
+259,2024-05-25,Belkin USB-C Hub,Accessori,1,382.41,Nord,S. Ricci
+669,2024-05-25,BenQ PD3220U,Monitor,3,579.69,Estero,S. Ricci
+1135,2024-05-25,ViewSonic VP2768a,Monitor,2,381.97,Sud,G. Colombo
+1145,2024-05-25,Microsoft Surface Laptop 5,Laptop,2,803.59,Sud,L. Bianchi
+35,2024-05-26,Sony Xperia 1 V,Smartphone,5,1010.35,Centro,A. Ferrari
+238,2024-05-26,Nothing Phone 2,Smartphone,1,1120.3,Nord,F. Marino
+345,2024-05-26,Microsoft Surface Laptop 5,Laptop,2,1746.26,Estero,A. Ferrari
+589,2024-05-26,Razer DeathAdder V3,Accessori,3,217.64,Nord,A. Ferrari
+664,2024-05-26,BenQ PD3220U,Monitor,1,983.93,Nord,D. Bruno
+952,2024-05-26,Dell XPS 15,Laptop,3,2323.29,Centro,A. Ferrari
+1030,2024-05-26,Microsoft Surface Pro 9,Tablet,2,535.13,Nord,A. Ferrari
+123,2024-05-27,ASUS ProArt 32,Monitor,3,771.59,Sud,F. Marino
+146,2024-05-27,Samsung Odyssey G7,Monitor,1,1146.97,Estero,S. Ricci
+288,2024-05-27,ViewSonic VP2768a,Monitor,2,550.19,Nord,S. Ricci
+289,2024-05-27,Acer Swift 5,Laptop,1,2769.67,Sud,F. Marino
+676,2024-05-27,Acer Swift 5,Laptop,2,1551.38,Sud,A. Ferrari
+867,2024-05-28,Acer Swift 5,Laptop,4,2447.74,Centro,P. Conti
+1087,2024-05-28,iPhone 15 Pro,Smartphone,3,924.37,Nord,A. Ferrari
+1143,2024-05-28,Dell XPS 15,Laptop,1,1469.83,Sud,S. Ricci
+370,2024-05-29,ViewSonic VP2768a,Monitor,1,796.09,Nord,E. Greco
+603,2024-05-30,Microsoft Surface Laptop 5,Laptop,2,1843.69,Sud,M. Rossi
+946,2024-05-30,Sony Xperia 1 V,Smartphone,1,544.23,Nord,D. Bruno
+1125,2024-05-31,Sony Xperia 1 V,Smartphone,2,1359.9,Centro,F. Marino
+1045,2024-06-01,Dell XPS 15,Laptop,3,2187.98,Estero,E. Greco
+1158,2024-06-01,Google Pixel 8,Smartphone,1,1381.31,Nord,L. Bianchi
+252,2024-06-02,Keychron K2 Keyboard,Accessori,2,212.33,Nord,G. Colombo
+348,2024-06-02,LG UltraWide 34,Monitor,2,1064.31,Centro,L. Bianchi
+420,2024-06-02,Microsoft Surface Laptop 5,Laptop,3,2722.89,Centro,A. Ferrari
+709,2024-06-02,HP Spectre x360,Laptop,2,2112.41,Centro,C. Gallo
+173,2024-06-03,iPhone 15 Pro,Smartphone,1,925.88,Sud,L. Bianchi
+480,2024-06-03,Samsung Galaxy S24,Smartphone,2,879.56,Centro,D. Bruno
+1096,2024-06-03,Dell XPS 15,Laptop,1,1045.21,Nord,G. Colombo
+65,2024-06-04,OnePlus 12,Smartphone,2,1066.33,Nord,D. Bruno
+109,2024-06-04,Dell XPS 15,Laptop,1,2480.78,Centro,P. Conti
+1110,2024-06-04,ASUS ZenBook 14,Laptop,1,838.89,Estero,F. Marino
+111,2024-06-05,iPad Pro 12.9,Tablet,2,1039.09,Estero,G. Colombo
+242,2024-06-05,Sony Xperia 1 V,Smartphone,1,1157.74,Sud,M. Rossi
+764,2024-06-05,Lenovo ThinkPad X1,Laptop,2,2977.35,Sud,A. Ferrari
+1157,2024-06-06,Keychron K2 Keyboard,Accessori,1,384.23,Nord,M. Rossi
+434,2024-06-07,ViewSonic VP2768a,Monitor,4,475.71,Nord,E. Greco
+838,2024-06-08,Samsung Galaxy S24,Smartphone,2,1136.96,Sud,D. Bruno
+983,2024-06-08,Samsung Odyssey G7,Monitor,3,1094.24,Sud,F. Marino
+178,2024-06-09,Sony Xperia 1 V,Smartphone,1,1447.95,Centro,D. Bruno
+286,2024-06-09,Sony WH-1000XM5,Accessori,3,149.08,Sud,S. Ricci
+454,2024-06-10,Razer DeathAdder V3,Accessori,2,298.43,Nord,S. Ricci
+675,2024-06-10,Google Pixel 8,Smartphone,1,409.7,Estero,G. Colombo
+681,2024-06-10,Xiaomi 14 Pro,Smartphone,3,938.89,Estero,C. Gallo
+745,2024-06-10,Microsoft Surface Pro 9,Tablet,3,711.34,Centro,F. Marino
+773,2024-06-10,Xiaomi 14 Pro,Smartphone,1,604.06,Sud,D. Bruno
+1104,2024-06-10,Microsoft Surface Pro 9,Tablet,3,716.14,Sud,D. Bruno
+1185,2024-06-10,Dell XPS 15,Laptop,1,2735.22,Estero,G. Colombo
+140,2024-06-11,Lenovo Tab P12 Pro,Tablet,3,334.9,Nord,S. Ricci
+225,2024-06-12,Samsung T7 SSD,Accessori,2,71.29,Nord,D. Bruno
+278,2024-06-12,ASUS ZenBook 14,Laptop,2,1457.32,Nord,C. Gallo
+324,2024-06-12,Huawei MatePad Pro,Tablet,3,535.9,Estero,C. Gallo
+336,2024-06-12,Samsung T7 SSD,Accessori,1,36.37,Estero,A. Ferrari
+783,2024-06-12,Razer DeathAdder V3,Accessori,4,134.27,Centro,S. Ricci
+201,2024-06-14,Samsung T7 SSD,Accessori,1,44.95,Sud,S. Ricci
+478,2024-06-14,Dell XPS 15,Laptop,2,2816.89,Centro,C. Gallo
+1077,2024-06-14,MacBook Pro 14,Laptop,1,2355.95,Sud,S. Ricci
+1183,2024-06-14,OnePlus 12,Smartphone,1,1147.19,Sud,F. Marino
+704,2024-06-15,Sony WH-1000XM5,Accessori,5,224.42,Nord,D. Bruno
+844,2024-06-15,iPad Pro 12.9,Tablet,2,831.75,Sud,E. Greco
+907,2024-06-15,Acer Swift 5,Laptop,2,1101.12,Estero,G. Colombo
+63,2024-06-16,Google Pixel 8,Smartphone,2,610.02,Centro,E. Greco
+311,2024-06-16,Sony WH-1000XM5,Accessori,1,97.05,Sud,L. Bianchi
+168,2024-06-17,BenQ PD3220U,Monitor,1,1064.49,Nord,A. Ferrari
+137,2024-06-18,Sony WH-1000XM5,Accessori,1,364.97,Nord,A. Ferrari
+330,2024-06-18,Lenovo Tab P12 Pro,Tablet,3,391.46,Centro,G. Colombo
+599,2024-06-18,Samsung Galaxy S24,Smartphone,1,1420.49,Sud,P. Conti
+957,2024-06-18,Microsoft Surface Pro 9,Tablet,1,588.83,Estero,P. Conti
+197,2024-06-19,LG UltraWide 34,Monitor,1,357.33,Sud,F. Marino
+234,2024-06-19,Lenovo ThinkPad X1,Laptop,1,2588.72,Nord,D. Bruno
+895,2024-06-19,ASUS ProArt 32,Monitor,1,1196.17,Centro,F. Marino
+1047,2024-06-19,LG UltraWide 34,Monitor,3,912.56,Sud,F. Marino
+76,2024-06-20,Xiaomi 14 Pro,Smartphone,1,564.91,Sud,A. Ferrari
+299,2024-06-20,Sony Xperia 1 V,Smartphone,1,942.3,Estero,C. Gallo
+368,2024-06-20,Nothing Phone 2,Smartphone,3,1470.65,Nord,F. Marino
+449,2024-06-20,Acer Swift 5,Laptop,1,2422.78,Nord,G. Colombo
+821,2024-06-20,Nothing Phone 2,Smartphone,1,1215.84,Estero,S. Ricci
+879,2024-06-20,Nothing Phone 2,Smartphone,1,1118.78,Sud,G. Colombo
+967,2024-06-20,ASUS ZenBook 14,Laptop,2,993.59,Sud,S. Ricci
+1118,2024-06-20,Apple AirPods Pro,Accessori,3,185.86,Sud,M. Rossi
+1019,2024-06-21,Nothing Phone 2,Smartphone,2,772.49,Centro,F. Marino
+673,2024-06-22,Sony WH-1000XM5,Accessori,2,359.68,Estero,D. Bruno
+1066,2024-06-22,Keychron K2 Keyboard,Accessori,1,288.9,Sud,S. Ricci
+132,2024-06-23,Belkin USB-C Hub,Accessori,3,126.48,Nord,P. Conti
+573,2024-06-23,iPhone 15 Pro,Smartphone,3,1327.75,Nord,P. Conti
+1130,2024-06-23,Samsung Odyssey G7,Monitor,1,1094.8,Sud,S. Ricci
+1155,2024-06-23,OnePlus 12,Smartphone,1,979.69,Sud,L. Bianchi
+545,2024-06-24,Sony WH-1000XM5,Accessori,1,90.6,Estero,E. Greco
+1007,2024-06-24,Logitech MX Master 3,Accessori,4,31.01,Sud,L. Bianchi
+266,2024-06-25,Keychron K2 Keyboard,Accessori,2,214.69,Nord,G. Colombo
+381,2024-06-25,Sony WH-1000XM5,Accessori,1,177.07,Estero,L. Bianchi
+693,2024-06-25,MacBook Pro 14,Laptop,1,2294.09,Centro,P. Conti
+853,2024-06-25,Logitech MX Master 3,Accessori,2,212.96,Estero,S. Ricci
+1126,2024-06-25,Lenovo ThinkPad X1,Laptop,3,2141.88,Nord,E. Greco
+92,2024-06-26,Huawei MatePad Pro,Tablet,1,804.96,Nord,E. Greco
+320,2024-06-26,Dell XPS 15,Laptop,4,2394.05,Nord,E. Greco
+730,2024-06-27,OnePlus 12,Smartphone,1,1313.48,Estero,C. Gallo
+914,2024-06-27,Xiaomi 14 Pro,Smartphone,1,528.26,Sud,L. Bianchi
+57,2024-06-28,Lenovo Tab P12 Pro,Tablet,2,1142.66,Nord,M. Rossi
+198,2024-06-28,ViewSonic VP2768a,Monitor,3,473.46,Nord,G. Colombo
+964,2024-06-28,OnePlus 12,Smartphone,3,495.36,Centro,D. Bruno
+243,2024-06-29,Lenovo Tab P12 Pro,Tablet,1,1279.03,Estero,L. Bianchi
+340,2024-06-29,Acer Swift 5,Laptop,1,1203.91,Estero,M. Rossi
+9,2024-06-30,Lenovo ThinkPad X1,Laptop,2,2302.8,Nord,A. Ferrari
+52,2024-06-30,ASUS ProArt 32,Monitor,5,961.0,Estero,G. Colombo
+814,2024-06-30,Sony WH-1000XM5,Accessori,1,259.11,Sud,A. Ferrari
+823,2024-06-30,Dell XPS 15,Laptop,1,867.58,Estero,C. Gallo
+1113,2024-06-30,BenQ PD3220U,Monitor,1,392.62,Centro,C. Gallo
+233,2024-07-01,Dell UltraSharp 27,Monitor,1,873.25,Nord,P. Conti
+459,2024-07-01,iPhone 15 Pro,Smartphone,2,685.18,Estero,M. Rossi
+1002,2024-07-01,Xiaomi 14 Pro,Smartphone,4,1485.28,Sud,A. Ferrari
+143,2024-07-02,Samsung Galaxy S24,Smartphone,1,852.26,Centro,A. Ferrari
+559,2024-07-02,Belkin USB-C Hub,Accessori,3,54.32,Estero,A. Ferrari
+614,2024-07-02,Apple AirPods Pro,Accessori,1,279.63,Centro,S. Ricci
+743,2024-07-02,ViewSonic VP2768a,Monitor,2,1087.68,Nord,A. Ferrari
+932,2024-07-02,Sony Xperia 1 V,Smartphone,5,416.52,Centro,A. Ferrari
+231,2024-07-03,ASUS ZenBook 14,Laptop,1,2529.11,Sud,M. Rossi
+428,2024-07-03,Keychron K2 Keyboard,Accessori,1,337.81,Sud,C. Gallo
+747,2024-07-03,Sony WH-1000XM5,Accessori,4,19.07,Nord,S. Ricci
+164,2024-07-04,Acer Swift 5,Laptop,1,2782.73,Centro,M. Rossi
+246,2024-07-04,Xiaomi 14 Pro,Smartphone,1,567.78,Sud,F. Marino
+51,2024-07-05,Logitech MX Master 3,Accessori,3,98.83,Nord,L. Bianchi
+153,2024-07-05,LG UltraWide 34,Monitor,3,559.38,Sud,G. Colombo
+442,2024-07-05,Samsung Galaxy S24,Smartphone,1,1455.38,Nord,E. Greco
+479,2024-07-05,Samsung T7 SSD,Accessori,2,270.61,Sud,F. Marino
+687,2024-07-05,Belkin USB-C Hub,Accessori,1,236.14,Estero,G. Colombo
+1028,2024-07-05,Samsung Galaxy S24,Smartphone,1,1152.84,Nord,E. Greco
+1035,2024-07-05,LG UltraWide 34,Monitor,1,1046.82,Estero,G. Colombo
+157,2024-07-06,HP Spectre x360,Laptop,1,1979.46,Sud,S. Ricci
+273,2024-07-06,MacBook Pro 14,Laptop,2,1227.24,Sud,L. Bianchi
+399,2024-07-06,iPad Pro 12.9,Tablet,2,740.37,Nord,E. Greco
+203,2024-07-07,Apple AirPods Pro,Accessori,2,390.4,Nord,P. Conti
+219,2024-07-07,BenQ PD3220U,Monitor,5,687.6,Nord,E. Greco
+943,2024-07-07,ViewSonic VP2768a,Monitor,3,1142.83,Nord,D. Bruno
+663,2024-07-08,MacBook Pro 14,Laptop,2,2846.51,Sud,C. Gallo
+1142,2024-07-08,Apple AirPods Pro,Accessori,2,174.28,Nord,P. Conti
+247,2024-07-09,iPhone 15 Pro,Smartphone,2,981.41,Sud,S. Ricci
+444,2024-07-09,Acer Swift 5,Laptop,3,1193.56,Estero,M. Rossi
+512,2024-07-09,Microsoft Surface Laptop 5,Laptop,2,1483.09,Estero,L. Bianchi
+534,2024-07-09,Google Pixel 8,Smartphone,1,528.56,Nord,P. Conti
+1132,2024-07-09,Xiaomi 14 Pro,Smartphone,1,451.51,Centro,L. Bianchi
+316,2024-07-10,Razer DeathAdder V3,Accessori,1,367.5,Sud,L. Bianchi
+392,2024-07-10,BenQ PD3220U,Monitor,1,815.6,Sud,E. Greco
+710,2024-07-10,ASUS ZenBook 14,Laptop,1,1348.77,Centro,E. Greco
+216,2024-07-11,Dell XPS 15,Laptop,3,2495.42,Estero,A. Ferrari
+711,2024-07-12,MacBook Pro 14,Laptop,1,1326.04,Centro,P. Conti
+1018,2024-07-12,Microsoft Surface Pro 9,Tablet,2,1107.33,Nord,G. Colombo
+79,2024-07-13,Google Pixel 8,Smartphone,1,827.99,Estero,E. Greco
+563,2024-07-13,BenQ PD3220U,Monitor,1,899.24,Estero,A. Ferrari
+810,2024-07-13,Razer DeathAdder V3,Accessori,3,43.67,Sud,L. Bianchi
+1014,2024-07-13,Lenovo ThinkPad X1,Laptop,5,1705.25,Nord,G. Colombo
+469,2024-07-14,Dell UltraSharp 27,Monitor,1,991.36,Nord,P. Conti
+594,2024-07-14,Nothing Phone 2,Smartphone,5,742.92,Sud,M. Rossi
+754,2024-07-14,MacBook Pro 14,Laptop,4,1534.66,Estero,E. Greco
+778,2024-07-14,Huawei MatePad Pro,Tablet,2,924.52,Nord,G. Colombo
+969,2024-07-14,OnePlus 12,Smartphone,1,1307.87,Estero,S. Ricci
+1008,2024-07-15,Nothing Phone 2,Smartphone,1,904.62,Nord,C. Gallo
+1043,2024-07-15,Sony Xperia 1 V,Smartphone,1,1292.48,Nord,G. Colombo
+60,2024-07-16,Anker PowerBank 26800,Accessori,1,288.34,Nord,C. Gallo
+136,2024-07-16,Keychron K2 Keyboard,Accessori,1,33.07,Sud,P. Conti
+274,2024-07-16,Amazon Fire HD 10,Tablet,1,1288.09,Centro,L. Bianchi
+648,2024-07-16,MacBook Pro 14,Laptop,1,2690.1,Sud,E. Greco
+1160,2024-07-16,Belkin USB-C Hub,Accessori,1,195.63,Sud,D. Bruno
+208,2024-07-17,Google Pixel 8,Smartphone,2,456.6,Centro,F. Marino
+498,2024-07-17,HP Spectre x360,Laptop,1,1779.71,Nord,D. Bruno
+501,2024-07-17,Razer DeathAdder V3,Accessori,4,280.09,Estero,P. Conti
+232,2024-07-18,Logitech MX Master 3,Accessori,2,391.79,Nord,M. Rossi
+360,2024-07-18,iPhone 15 Pro,Smartphone,1,1436.26,Sud,S. Ricci
+593,2024-07-18,Microsoft Surface Laptop 5,Laptop,2,2330.48,Centro,M. Rossi
+721,2024-07-18,Dell UltraSharp 27,Monitor,4,399.68,Centro,C. Gallo
+1010,2024-07-18,iPhone 15 Pro,Smartphone,2,938.61,Sud,C. Gallo
+390,2024-07-19,Microsoft Surface Pro 9,Tablet,1,756.86,Nord,S. Ricci
+616,2024-07-19,BenQ PD3220U,Monitor,1,851.34,Nord,F. Marino
+718,2024-07-19,HP Spectre x360,Laptop,1,2769.54,Nord,E. Greco
+318,2024-07-20,Huawei MatePad Pro,Tablet,5,1133.82,Centro,S. Ricci
+775,2024-07-20,LG UltraWide 34,Monitor,1,583.32,Centro,G. Colombo
+791,2024-07-20,Huawei MatePad Pro,Tablet,2,835.16,Centro,M. Rossi
+1053,2024-07-20,Anker PowerBank 26800,Accessori,1,27.73,Sud,P. Conti
+511,2024-07-21,Samsung T7 SSD,Accessori,2,37.73,Sud,S. Ricci
+724,2024-07-21,LG UltraWide 34,Monitor,4,801.02,Centro,P. Conti
+90,2024-07-22,Anker PowerBank 26800,Accessori,1,281.43,Centro,L. Bianchi
+165,2024-07-22,iPhone 15 Pro,Smartphone,4,1305.61,Nord,G. Colombo
+357,2024-07-22,Samsung T7 SSD,Accessori,1,122.86,Estero,D. Bruno
+963,2024-07-22,Microsoft Surface Laptop 5,Laptop,1,1648.45,Nord,F. Marino
+25,2024-07-23,Samsung T7 SSD,Accessori,1,215.68,Nord,G. Colombo
+752,2024-07-23,Samsung Galaxy Tab S9,Tablet,2,1022.58,Centro,A. Ferrari
+108,2024-07-24,Xiaomi 14 Pro,Smartphone,2,457.97,Nord,P. Conti
+445,2024-07-24,HP Spectre x360,Laptop,3,2500.76,Nord,L. Bianchi
+999,2024-07-24,LG UltraWide 34,Monitor,2,1096.81,Nord,F. Marino
+516,2024-07-25,Microsoft Surface Laptop 5,Laptop,1,2050.08,Nord,G. Colombo
+528,2024-07-25,ViewSonic VP2768a,Monitor,1,273.18,Sud,S. Ricci
+194,2024-07-26,ASUS ProArt 32,Monitor,1,633.78,Estero,A. Ferrari
+349,2024-07-26,Xiaomi 14 Pro,Smartphone,1,1099.42,Centro,L. Bianchi
+460,2024-07-26,Anker PowerBank 26800,Accessori,1,57.72,Centro,L. Bianchi
+668,2024-07-26,Amazon Fire HD 10,Tablet,1,1002.62,Estero,C. Gallo
+29,2024-07-27,MacBook Pro 14,Laptop,2,1578.45,Sud,M. Rossi
+99,2024-07-27,Nothing Phone 2,Smartphone,1,922.7,Centro,D. Bruno
+671,2024-07-27,Amazon Fire HD 10,Tablet,1,593.25,Estero,C. Gallo
+122,2024-07-28,Sony Xperia 1 V,Smartphone,1,575.91,Sud,D. Bruno
+138,2024-07-28,Keychron K2 Keyboard,Accessori,1,315.98,Nord,P. Conti
+396,2024-07-28,ASUS ProArt 32,Monitor,2,670.66,Nord,P. Conti
+537,2024-07-28,Sony WH-1000XM5,Accessori,1,346.71,Nord,L. Bianchi
+656,2024-07-28,Samsung Galaxy S24,Smartphone,1,1042.91,Nord,C. Gallo
+1149,2024-07-28,OnePlus 12,Smartphone,1,449.4,Centro,D. Bruno
+54,2024-07-29,Anker PowerBank 26800,Accessori,1,318.2,Nord,M. Rossi
+1029,2024-07-29,Nothing Phone 2,Smartphone,3,1096.32,Estero,S. Ricci
+1193,2024-07-29,ASUS ZenBook 14,Laptop,2,2171.82,Sud,D. Bruno
+284,2024-07-30,ASUS ProArt 32,Monitor,1,829.9,Sud,M. Rossi
+342,2024-07-30,Acer Swift 5,Laptop,1,2354.77,Nord,C. Gallo
+1172,2024-07-30,Huawei MatePad Pro,Tablet,2,1061.47,Sud,L. Bianchi
+308,2024-07-31,ASUS ProArt 32,Monitor,2,1010.9,Estero,G. Colombo
+965,2024-07-31,Belkin USB-C Hub,Accessori,1,295.64,Estero,E. Greco
+968,2024-07-31,HP Spectre x360,Laptop,2,2460.54,Nord,A. Ferrari
+1120,2024-07-31,Sony Xperia 1 V,Smartphone,1,1227.53,Sud,G. Colombo
+263,2024-08-01,iPad Pro 12.9,Tablet,1,926.16,Nord,S. Ricci
+280,2024-08-01,Huawei MatePad Pro,Tablet,3,928.26,Sud,S. Ricci
+297,2024-08-01,Keychron K2 Keyboard,Accessori,4,32.81,Estero,D. Bruno
+755,2024-08-01,Apple AirPods Pro,Accessori,3,105.15,Centro,P. Conti
+982,2024-08-01,iPhone 15 Pro,Smartphone,1,543.36,Nord,F. Marino
+1140,2024-08-01,Keychron K2 Keyboard,Accessori,1,203.21,Sud,C. Gallo
+162,2024-08-02,Huawei MatePad Pro,Tablet,1,713.88,Nord,D. Bruno
+488,2024-08-02,Razer DeathAdder V3,Accessori,1,162.91,Sud,L. Bianchi
+802,2024-08-02,Sony Xperia 1 V,Smartphone,2,889.88,Centro,L. Bianchi
+78,2024-08-03,Nothing Phone 2,Smartphone,2,1164.08,Estero,P. Conti
+1048,2024-08-03,Amazon Fire HD 10,Tablet,2,752.26,Nord,M. Rossi
+657,2024-08-04,Amazon Fire HD 10,Tablet,1,979.61,Centro,E. Greco
+795,2024-08-04,iPhone 15 Pro,Smartphone,2,1393.04,Sud,D. Bruno
+1032,2024-08-04,iPad Pro 12.9,Tablet,1,571.71,Nord,S. Ricci
+71,2024-08-05,Microsoft Surface Laptop 5,Laptop,4,1938.51,Nord,G. Colombo
+860,2024-08-05,Lenovo Tab P12 Pro,Tablet,1,851.05,Sud,F. Marino
+930,2024-08-05,Lenovo Tab P12 Pro,Tablet,3,995.65,Nord,D. Bruno
+14,2024-08-07,Razer DeathAdder V3,Accessori,1,397.98,Nord,D. Bruno
+411,2024-08-07,Sony WH-1000XM5,Accessori,1,333.77,Nord,P. Conti
+1194,2024-08-07,Apple AirPods Pro,Accessori,1,375.28,Centro,D. Bruno
+241,2024-08-08,Samsung Galaxy Tab S9,Tablet,1,620.21,Nord,S. Ricci
+1068,2024-08-08,Google Pixel 8,Smartphone,2,1236.72,Nord,F. Marino
+1112,2024-08-08,Dell XPS 15,Laptop,1,1292.01,Nord,F. Marino
+1024,2024-08-09,Dell UltraSharp 27,Monitor,1,631.19,Centro,D. Bruno
+540,2024-08-10,Lenovo Tab P12 Pro,Tablet,1,776.4,Nord,C. Gallo
+706,2024-08-10,Huawei MatePad Pro,Tablet,1,1207.92,Sud,G. Colombo
+918,2024-08-10,Xiaomi 14 Pro,Smartphone,3,1233.25,Nord,M. Rossi
+81,2024-08-11,OnePlus 12,Smartphone,1,1146.06,Sud,A. Ferrari
+196,2024-08-11,Amazon Fire HD 10,Tablet,1,1169.52,Centro,G. Colombo
+239,2024-08-11,Sony WH-1000XM5,Accessori,3,165.93,Estero,D. Bruno
+1020,2024-08-11,Acer Swift 5,Laptop,3,2530.73,Estero,C. Gallo
+1069,2024-08-11,Samsung T7 SSD,Accessori,2,205.68,Estero,C. Gallo
+117,2024-08-12,Acer Swift 5,Laptop,1,1684.52,Nord,C. Gallo
+217,2024-08-12,Lenovo ThinkPad X1,Laptop,2,1321.57,Sud,S. Ricci
+373,2024-08-12,ViewSonic VP2768a,Monitor,1,1054.4,Centro,D. Bruno
+615,2024-08-12,Nothing Phone 2,Smartphone,2,920.39,Sud,A. Ferrari
+665,2024-08-12,Microsoft Surface Laptop 5,Laptop,2,2567.6,Nord,M. Rossi
+107,2024-08-13,iPhone 15 Pro,Smartphone,1,1346.9,Nord,L. Bianchi
+765,2024-08-13,Microsoft Surface Laptop 5,Laptop,1,2306.79,Nord,L. Bianchi
+66,2024-08-14,BenQ PD3220U,Monitor,1,1105.12,Centro,A. Ferrari
+73,2024-08-14,Huawei MatePad Pro,Tablet,3,725.74,Estero,D. Bruno
+703,2024-08-14,Samsung Galaxy Tab S9,Tablet,1,469.61,Nord,F. Marino
+805,2024-08-14,ASUS ZenBook 14,Laptop,1,2739.77,Nord,C. Gallo
+1044,2024-08-14,OnePlus 12,Smartphone,4,1408.72,Nord,G. Colombo
+142,2024-08-15,Lenovo ThinkPad X1,Laptop,3,900.18,Centro,S. Ricci
+570,2024-08-15,Sony WH-1000XM5,Accessori,1,208.41,Nord,D. Bruno
+920,2024-08-15,Microsoft Surface Pro 9,Tablet,1,1046.09,Estero,G. Colombo
+1154,2024-08-15,ASUS ZenBook 14,Laptop,2,1682.96,Nord,M. Rossi
+1197,2024-08-15,Dell XPS 15,Laptop,2,932.08,Nord,E. Greco
+304,2024-08-16,Dell UltraSharp 27,Monitor,1,935.74,Nord,F. Marino
+607,2024-08-16,Google Pixel 8,Smartphone,3,610.76,Sud,L. Bianchi
+758,2024-08-16,BenQ PD3220U,Monitor,1,459.98,Nord,E. Greco
+1127,2024-08-16,Amazon Fire HD 10,Tablet,2,917.19,Sud,F. Marino
+1163,2024-08-16,Acer Swift 5,Laptop,1,2521.34,Nord,C. Gallo
+218,2024-08-17,Dell XPS 15,Laptop,1,2577.97,Sud,G. Colombo
+955,2024-08-17,Samsung Galaxy Tab S9,Tablet,1,420.49,Nord,D. Bruno
+1133,2024-08-17,Sony Xperia 1 V,Smartphone,1,771.88,Nord,P. Conti
+256,2024-08-18,Xiaomi 14 Pro,Smartphone,1,1364.76,Centro,P. Conti
+387,2024-08-18,Lenovo Tab P12 Pro,Tablet,1,513.8,Nord,L. Bianchi
+692,2024-08-18,Dell UltraSharp 27,Monitor,1,781.33,Estero,S. Ricci
+699,2024-08-18,Samsung Galaxy S24,Smartphone,3,536.54,Nord,S. Ricci
+457,2024-08-19,Google Pixel 8,Smartphone,3,498.46,Estero,S. Ricci
+826,2024-08-19,Belkin USB-C Hub,Accessori,1,133.88,Nord,M. Rossi
+84,2024-08-20,Nothing Phone 2,Smartphone,3,705.08,Estero,E. Greco
+409,2024-08-20,Samsung T7 SSD,Accessori,2,349.18,Estero,L. Bianchi
+798,2024-08-20,Lenovo ThinkPad X1,Laptop,2,2794.76,Centro,L. Bianchi
+842,2024-08-20,iPhone 15 Pro,Smartphone,1,785.58,Sud,A. Ferrari
+923,2024-08-20,Lenovo ThinkPad X1,Laptop,1,2382.61,Centro,S. Ricci
+1003,2024-08-20,Lenovo ThinkPad X1,Laptop,1,1306.81,Estero,M. Rossi
+343,2024-08-21,Xiaomi 14 Pro,Smartphone,2,1426.29,Estero,D. Bruno
+544,2024-08-21,BenQ PD3220U,Monitor,1,660.98,Centro,A. Ferrari
+42,2024-08-22,Amazon Fire HD 10,Tablet,5,372.26,Nord,S. Ricci
+398,2024-08-22,Lenovo Tab P12 Pro,Tablet,1,412.21,Nord,C. Gallo
+410,2024-08-22,Huawei MatePad Pro,Tablet,1,362.33,Sud,G. Colombo
+452,2024-08-22,Apple AirPods Pro,Accessori,2,211.06,Centro,E. Greco
+902,2024-08-22,Keychron K2 Keyboard,Accessori,2,107.53,Nord,A. Ferrari
+925,2024-08-22,Nothing Phone 2,Smartphone,1,1374.05,Centro,P. Conti
+6,2024-08-23,Lenovo Tab P12 Pro,Tablet,1,592.18,Centro,F. Marino
+125,2024-08-24,Samsung Galaxy S24,Smartphone,1,1083.9,Sud,D. Bruno
+621,2024-08-24,iPad Pro 12.9,Tablet,1,366.36,Nord,P. Conti
+1175,2024-08-24,Samsung Galaxy S24,Smartphone,1,642.67,Nord,S. Ricci
+319,2024-08-25,BenQ PD3220U,Monitor,1,609.31,Nord,D. Bruno
+518,2024-08-25,Huawei MatePad Pro,Tablet,4,980.17,Nord,D. Bruno
+95,2024-08-26,Sony Xperia 1 V,Smartphone,2,753.54,Nord,L. Bianchi
+267,2024-08-26,HP Spectre x360,Laptop,1,1011.99,Nord,E. Greco
+82,2024-08-27,Logitech MX Master 3,Accessori,3,243.92,Centro,L. Bianchi
+300,2024-08-27,Nothing Phone 2,Smartphone,1,577.74,Sud,S. Ricci
+55,2024-08-28,Microsoft Surface Laptop 5,Laptop,3,1568.25,Estero,G. Colombo
+866,2024-08-28,OnePlus 12,Smartphone,2,763.67,Sud,S. Ricci
+1061,2024-08-28,Lenovo ThinkPad X1,Laptop,5,1673.62,Nord,E. Greco
+1071,2024-08-28,Sony Xperia 1 V,Smartphone,1,526.63,Estero,D. Bruno
+1106,2024-08-28,Samsung Galaxy S24,Smartphone,1,1045.42,Centro,P. Conti
+1199,2024-08-28,Google Pixel 8,Smartphone,1,1466.3,Sud,A. Ferrari
+532,2024-08-29,Lenovo ThinkPad X1,Laptop,2,2028.87,Estero,F. Marino
+686,2024-08-29,Samsung T7 SSD,Accessori,1,208.53,Nord,F. Marino
+1108,2024-08-29,Samsung Odyssey G7,Monitor,2,517.33,Centro,D. Bruno
+101,2024-08-30,Microsoft Surface Pro 9,Tablet,1,1044.94,Nord,D. Bruno
+277,2024-08-30,Samsung Galaxy Tab S9,Tablet,2,814.51,Nord,P. Conti
+328,2024-08-30,Dell XPS 15,Laptop,1,2355.67,Estero,M. Rossi
+522,2024-08-30,Keychron K2 Keyboard,Accessori,2,22.22,Nord,S. Ricci
+689,2024-08-30,Keychron K2 Keyboard,Accessori,1,70.1,Estero,C. Gallo
+820,2024-08-30,ViewSonic VP2768a,Monitor,1,396.62,Sud,C. Gallo
+677,2024-08-31,Samsung Galaxy S24,Smartphone,3,694.98,Estero,G. Colombo
+1023,2024-08-31,Google Pixel 8,Smartphone,2,1115.69,Nord,S. Ricci
+1084,2024-08-31,Xiaomi 14 Pro,Smartphone,1,1231.14,Estero,P. Conti
+1147,2024-08-31,Keychron K2 Keyboard,Accessori,2,210.81,Sud,D. Bruno
+419,2024-09-01,HP Spectre x360,Laptop,1,2572.11,Nord,F. Marino
+893,2024-09-01,Nothing Phone 2,Smartphone,2,1292.5,Nord,G. Colombo
+291,2024-09-02,Microsoft Surface Laptop 5,Laptop,1,2851.65,Centro,A. Ferrari
+489,2024-09-02,BenQ PD3220U,Monitor,2,901.8,Nord,L. Bianchi
+496,2024-09-02,MacBook Pro 14,Laptop,1,2203.02,Estero,D. Bruno
+959,2024-09-02,Keychron K2 Keyboard,Accessori,2,63.41,Nord,P. Conti
+155,2024-09-03,Belkin USB-C Hub,Accessori,2,147.71,Nord,L. Bianchi
+526,2024-09-03,Lenovo ThinkPad X1,Laptop,2,2694.28,Nord,S. Ricci
+639,2024-09-03,Logitech MX Master 3,Accessori,1,71.81,Nord,L. Bianchi
+130,2024-09-04,Anker PowerBank 26800,Accessori,1,73.96,Nord,P. Conti
+264,2024-09-04,Microsoft Surface Laptop 5,Laptop,2,1453.35,Nord,M. Rossi
+492,2024-09-04,ASUS ProArt 32,Monitor,4,405.75,Estero,A. Ferrari
+564,2024-09-04,Apple AirPods Pro,Accessori,3,186.46,Nord,F. Marino
+634,2024-09-04,Logitech MX Master 3,Accessori,1,204.3,Nord,F. Marino
+872,2024-09-05,ASUS ZenBook 14,Laptop,3,1553.27,Nord,A. Ferrari
+980,2024-09-05,Samsung Galaxy S24,Smartphone,1,569.01,Nord,G. Colombo
+1144,2024-09-05,Dell XPS 15,Laptop,1,2096.17,Nord,S. Ricci
+538,2024-09-06,Samsung Galaxy S24,Smartphone,1,462.81,Sud,G. Colombo
+622,2024-09-06,Samsung T7 SSD,Accessori,1,268.08,Nord,P. Conti
+695,2024-09-06,ASUS ProArt 32,Monitor,3,611.02,Nord,A. Ferrari
+727,2024-09-06,ASUS ZenBook 14,Laptop,2,2463.73,Estero,D. Bruno
+753,2024-09-06,Apple AirPods Pro,Accessori,2,133.15,Centro,P. Conti
+93,2024-09-07,Lenovo ThinkPad X1,Laptop,2,2622.16,Centro,E. Greco
+903,2024-09-07,ASUS ProArt 32,Monitor,3,836.45,Nord,A. Ferrari
+174,2024-09-08,ASUS ProArt 32,Monitor,1,325.75,Centro,L. Bianchi
+714,2024-09-08,MacBook Pro 14,Laptop,1,2932.38,Nord,L. Bianchi
+972,2024-09-08,Anker PowerBank 26800,Accessori,1,309.59,Sud,L. Bianchi
+118,2024-09-09,Xiaomi 14 Pro,Smartphone,1,874.23,Nord,S. Ricci
+716,2024-09-09,HP Spectre x360,Laptop,1,2557.82,Estero,D. Bruno
+970,2024-09-09,Lenovo Tab P12 Pro,Tablet,1,1090.22,Nord,S. Ricci
+1006,2024-09-09,Samsung Odyssey G7,Monitor,1,722.0,Sud,C. Gallo
+1179,2024-09-09,Dell XPS 15,Laptop,2,2043.56,Centro,P. Conti
+70,2024-09-10,Samsung Galaxy S24,Smartphone,2,405.1,Centro,L. Bianchi
+427,2024-09-10,Samsung Galaxy S24,Smartphone,1,1052.32,Sud,M. Rossi
+568,2024-09-10,Apple AirPods Pro,Accessori,2,140.84,Nord,S. Ricci
+1058,2024-09-10,OnePlus 12,Smartphone,3,1059.09,Estero,S. Ricci
+465,2024-09-11,Acer Swift 5,Laptop,1,1577.68,Estero,S. Ricci
+891,2024-09-11,Acer Swift 5,Laptop,1,882.24,Sud,A. Ferrari
+917,2024-09-11,Acer Swift 5,Laptop,4,917.86,Sud,G. Colombo
+350,2024-09-12,Samsung T7 SSD,Accessori,2,345.02,Nord,C. Gallo
+467,2024-09-12,Xiaomi 14 Pro,Smartphone,1,495.49,Sud,E. Greco
+678,2024-09-12,Samsung Odyssey G7,Monitor,2,1078.11,Nord,G. Colombo
+1001,2024-09-12,Sony Xperia 1 V,Smartphone,2,1052.01,Centro,E. Greco
+19,2024-09-13,BenQ PD3220U,Monitor,3,1075.99,Nord,C. Gallo
+776,2024-09-13,iPhone 15 Pro,Smartphone,2,1365.55,Estero,M. Rossi
+172,2024-09-14,ASUS ZenBook 14,Laptop,1,2522.1,Estero,C. Gallo
+220,2024-09-14,Samsung Galaxy Tab S9,Tablet,3,1100.26,Nord,S. Ricci
+470,2024-09-14,Google Pixel 8,Smartphone,1,749.77,Nord,S. Ricci
+587,2024-09-14,Huawei MatePad Pro,Tablet,1,414.41,Sud,D. Bruno
+632,2024-09-14,Dell XPS 15,Laptop,3,2573.39,Centro,A. Ferrari
+650,2024-09-14,LG UltraWide 34,Monitor,1,372.81,Centro,M. Rossi
+47,2024-09-15,Nothing Phone 2,Smartphone,1,1096.71,Estero,M. Rossi
+204,2024-09-16,Xiaomi 14 Pro,Smartphone,2,1270.0,Estero,D. Bruno
+531,2024-09-16,Samsung Galaxy S24,Smartphone,3,1363.14,Nord,L. Bianchi
+1116,2024-09-16,Acer Swift 5,Laptop,1,1250.85,Sud,S. Ricci
+131,2024-09-17,Samsung Odyssey G7,Monitor,3,511.44,Centro,E. Greco
+213,2024-09-17,Google Pixel 8,Smartphone,1,1445.29,Nord,D. Bruno
+312,2024-09-18,iPhone 15 Pro,Smartphone,1,963.57,Sud,M. Rossi
+525,2024-09-18,Samsung T7 SSD,Accessori,2,244.63,Nord,L. Bianchi
+750,2024-09-18,Amazon Fire HD 10,Tablet,1,336.74,Sud,A. Ferrari
+1167,2024-09-18,Samsung Galaxy S24,Smartphone,2,1018.39,Nord,E. Greco
+962,2024-09-19,OnePlus 12,Smartphone,1,1064.59,Estero,F. Marino
+1198,2024-09-19,Samsung T7 SSD,Accessori,1,355.38,Centro,A. Ferrari
+237,2024-09-20,Nothing Phone 2,Smartphone,1,677.65,Centro,G. Colombo
+633,2024-09-20,Dell XPS 15,Laptop,1,2886.17,Centro,A. Ferrari
+640,2024-09-20,Samsung Galaxy Tab S9,Tablet,1,456.36,Centro,L. Bianchi
+834,2024-09-20,ASUS ZenBook 14,Laptop,1,1499.67,Nord,S. Ricci
+937,2024-09-20,Samsung T7 SSD,Accessori,3,61.17,Sud,P. Conti
+385,2024-09-21,Dell XPS 15,Laptop,1,1737.01,Sud,E. Greco
+437,2024-09-21,ViewSonic VP2768a,Monitor,1,602.28,Centro,S. Ricci
+503,2024-09-21,Keychron K2 Keyboard,Accessori,1,306.73,Nord,A. Ferrari
+515,2024-09-21,Logitech MX Master 3,Accessori,1,79.41,Nord,C. Gallo
+638,2024-09-21,Samsung Galaxy S24,Smartphone,1,787.19,Estero,D. Bruno
+1184,2024-09-21,ViewSonic VP2768a,Monitor,1,513.04,Sud,D. Bruno
+1195,2024-09-21,Samsung Galaxy S24,Smartphone,1,412.52,Centro,P. Conti
+258,2024-09-22,Dell XPS 15,Laptop,1,2855.42,Nord,C. Gallo
+741,2024-09-22,Acer Swift 5,Laptop,1,1646.73,Nord,G. Colombo
+75,2024-09-23,Samsung Galaxy S24,Smartphone,1,484.23,Nord,S. Ricci
+722,2024-09-23,HP Spectre x360,Laptop,2,1236.19,Estero,G. Colombo
+792,2024-09-23,HP Spectre x360,Laptop,3,892.32,Estero,C. Gallo
+1189,2024-09-23,LG UltraWide 34,Monitor,2,837.59,Centro,D. Bruno
+40,2024-09-24,Google Pixel 8,Smartphone,1,1186.81,Nord,E. Greco
+553,2024-09-24,Samsung T7 SSD,Accessori,2,131.23,Nord,D. Bruno
+1181,2024-09-24,Dell UltraSharp 27,Monitor,1,893.08,Estero,C. Gallo
+282,2024-09-25,Amazon Fire HD 10,Tablet,2,679.19,Estero,G. Colombo
+327,2024-09-25,OnePlus 12,Smartphone,1,728.88,Nord,C. Gallo
+341,2024-09-25,Microsoft Surface Laptop 5,Laptop,1,2598.59,Nord,M. Rossi
+734,2024-09-25,BenQ PD3220U,Monitor,1,517.97,Sud,F. Marino
+255,2024-09-26,OnePlus 12,Smartphone,3,480.13,Estero,L. Bianchi
+477,2024-09-26,Google Pixel 8,Smartphone,3,620.61,Nord,A. Ferrari
+601,2024-09-26,Dell XPS 15,Laptop,1,2528.77,Nord,C. Gallo
+737,2024-09-26,Amazon Fire HD 10,Tablet,1,665.35,Centro,L. Bianchi
+991,2024-09-27,Dell XPS 15,Laptop,4,1176.9,Centro,M. Rossi
+1141,2024-09-27,Dell XPS 15,Laptop,1,870.74,Nord,C. Gallo
+176,2024-09-28,Xiaomi 14 Pro,Smartphone,2,508.1,Centro,C. Gallo
+450,2024-09-28,Razer DeathAdder V3,Accessori,1,41.76,Estero,S. Ricci
+536,2024-09-28,iPhone 15 Pro,Smartphone,3,564.86,Estero,F. Marino
+23,2024-09-29,Samsung Odyssey G7,Monitor,2,1148.51,Nord,C. Gallo
+192,2024-09-29,BenQ PD3220U,Monitor,2,883.65,Sud,E. Greco
+279,2024-09-29,Xiaomi 14 Pro,Smartphone,1,1296.32,Sud,L. Bianchi
+876,2024-09-29,Acer Swift 5,Laptop,2,1843.1,Nord,E. Greco
+10,2024-09-30,Samsung Odyssey G7,Monitor,1,505.45,Estero,C. Gallo
+548,2024-09-30,Amazon Fire HD 10,Tablet,5,960.97,Centro,M. Rossi
+613,2024-09-30,Acer Swift 5,Laptop,2,2462.11,Sud,L. Bianchi
+690,2024-09-30,ASUS ProArt 32,Monitor,1,783.03,Sud,E. Greco
+896,2024-09-30,Samsung T7 SSD,Accessori,1,193.66,Centro,G. Colombo
+1040,2024-09-30,iPhone 15 Pro,Smartphone,1,865.16,Centro,S. Ricci
+1094,2024-09-30,HP Spectre x360,Laptop,1,1176.82,Sud,E. Greco
+272,2024-10-01,MacBook Pro 14,Laptop,1,2740.4,Centro,E. Greco
+433,2024-10-01,Xiaomi 14 Pro,Smartphone,2,1316.98,Centro,L. Bianchi
+509,2024-10-01,Razer DeathAdder V3,Accessori,1,267.82,Sud,D. Bruno
+602,2024-10-01,Google Pixel 8,Smartphone,1,633.69,Nord,F. Marino
+80,2024-10-02,BenQ PD3220U,Monitor,2,1101.92,Sud,S. Ricci
+404,2024-10-02,Acer Swift 5,Laptop,1,2059.02,Estero,C. Gallo
+618,2024-10-02,iPad Pro 12.9,Tablet,1,1047.3,Estero,F. Marino
+768,2024-10-02,ASUS ZenBook 14,Laptop,1,1368.05,Sud,A. Ferrari
+793,2024-10-02,Sony Xperia 1 V,Smartphone,1,825.14,Centro,M. Rossi
+919,2024-10-02,Microsoft Surface Laptop 5,Laptop,1,1931.79,Nord,G. Colombo
+1173,2024-10-02,Microsoft Surface Laptop 5,Laptop,3,1778.39,Nord,E. Greco
+169,2024-10-03,Samsung Galaxy S24,Smartphone,1,1352.09,Nord,F. Marino
+215,2024-10-03,Logitech MX Master 3,Accessori,2,352.03,Centro,P. Conti
+606,2024-10-03,LG UltraWide 34,Monitor,3,1030.0,Sud,C. Gallo
+683,2024-10-03,Lenovo ThinkPad X1,Laptop,1,2308.95,Nord,L. Bianchi
+476,2024-10-04,OnePlus 12,Smartphone,1,460.78,Centro,M. Rossi
+376,2024-10-05,Lenovo ThinkPad X1,Laptop,2,2586.05,Sud,L. Bianchi
+804,2024-10-05,Sony WH-1000XM5,Accessori,1,242.77,Sud,E. Greco
+978,2024-10-05,Google Pixel 8,Smartphone,3,1152.46,Nord,F. Marino
+50,2024-10-06,Lenovo ThinkPad X1,Laptop,2,1124.81,Nord,S. Ricci
+701,2024-10-07,Microsoft Surface Laptop 5,Laptop,1,2481.99,Nord,S. Ricci
+881,2024-10-07,MacBook Pro 14,Laptop,3,825.32,Nord,L. Bianchi
+661,2024-10-08,Huawei MatePad Pro,Tablet,2,459.74,Estero,M. Rossi
+744,2024-10-08,Google Pixel 8,Smartphone,2,986.29,Sud,F. Marino
+818,2024-10-08,iPhone 15 Pro,Smartphone,1,765.61,Sud,P. Conti
+134,2024-10-09,ASUS ProArt 32,Monitor,1,554.69,Nord,G. Colombo
+630,2024-10-09,Xiaomi 14 Pro,Smartphone,1,1251.72,Sud,G. Colombo
+658,2024-10-09,ASUS ProArt 32,Monitor,1,780.14,Sud,S. Ricci
+446,2024-10-10,Google Pixel 8,Smartphone,1,1019.19,Nord,P. Conti
+1102,2024-10-10,Logitech MX Master 3,Accessori,1,203.72,Sud,P. Conti
+180,2024-10-11,ASUS ZenBook 14,Laptop,2,2273.03,Sud,E. Greco
+777,2024-10-11,Anker PowerBank 26800,Accessori,1,359.93,Centro,L. Bianchi
+313,2024-10-13,Nothing Phone 2,Smartphone,1,422.95,Nord,M. Rossi
+981,2024-10-13,Amazon Fire HD 10,Tablet,3,1011.55,Centro,L. Bianchi
+3,2024-10-14,Acer Swift 5,Laptop,2,1721.94,Sud,S. Ricci
+329,2024-10-14,OnePlus 12,Smartphone,2,546.5,Nord,G. Colombo
+774,2024-10-14,Logitech MX Master 3,Accessori,1,369.46,Nord,D. Bruno
+1151,2024-10-14,Huawei MatePad Pro,Tablet,2,491.43,Centro,P. Conti
+200,2024-10-15,ASUS ProArt 32,Monitor,2,1086.95,Centro,P. Conti
+354,2024-10-15,Microsoft Surface Laptop 5,Laptop,3,2288.48,Sud,E. Greco
+185,2024-10-16,LG UltraWide 34,Monitor,1,850.51,Nord,C. Gallo
+757,2024-10-16,ASUS ZenBook 14,Laptop,2,1136.03,Centro,E. Greco
+801,2024-10-16,Keychron K2 Keyboard,Accessori,1,73.95,Centro,M. Rossi
+822,2024-10-16,Dell UltraSharp 27,Monitor,2,266.78,Sud,F. Marino
+1134,2024-10-16,ViewSonic VP2768a,Monitor,2,1051.27,Nord,S. Ricci
+475,2024-10-17,Amazon Fire HD 10,Tablet,4,1135.7,Estero,D. Bruno
+839,2024-10-17,Microsoft Surface Laptop 5,Laptop,3,2335.92,Nord,S. Ricci
+1017,2024-10-17,Lenovo Tab P12 Pro,Tablet,1,994.96,Sud,F. Marino
+1056,2024-10-17,Acer Swift 5,Laptop,1,2500.39,Estero,D. Bruno
+39,2024-10-18,ASUS ZenBook 14,Laptop,1,979.36,Centro,P. Conti
+742,2024-10-18,Samsung Galaxy Tab S9,Tablet,2,857.14,Centro,P. Conti
+1079,2024-10-18,Microsoft Surface Laptop 5,Laptop,1,2215.02,Nord,M. Rossi
+135,2024-10-19,Nothing Phone 2,Smartphone,2,447.01,Centro,E. Greco
+205,2024-10-19,Dell UltraSharp 27,Monitor,2,725.3,Estero,D. Bruno
+364,2024-10-19,Huawei MatePad Pro,Tablet,1,437.84,Nord,D. Bruno
+1011,2024-10-19,Xiaomi 14 Pro,Smartphone,3,956.35,Sud,D. Bruno
+1075,2024-10-19,MacBook Pro 14,Laptop,1,1894.84,Nord,F. Marino
+555,2024-10-20,Samsung Odyssey G7,Monitor,4,989.55,Nord,L. Bianchi
+779,2024-10-20,Lenovo ThinkPad X1,Laptop,3,1523.43,Sud,G. Colombo
+835,2024-10-20,MacBook Pro 14,Laptop,1,2761.93,Sud,M. Rossi
+694,2024-10-21,Amazon Fire HD 10,Tablet,1,1079.31,Sud,C. Gallo
+7,2024-10-22,MacBook Pro 14,Laptop,1,1300.38,Nord,L. Bianchi
+120,2024-10-22,Microsoft Surface Laptop 5,Laptop,1,1940.72,Sud,S. Ricci
+388,2024-10-22,Microsoft Surface Laptop 5,Laptop,1,1603.74,Nord,L. Bianchi
+655,2024-10-22,Amazon Fire HD 10,Tablet,1,953.55,Centro,F. Marino
+659,2024-10-22,Sony Xperia 1 V,Smartphone,1,550.88,Estero,L. Bianchi
+1026,2024-10-22,Sony Xperia 1 V,Smartphone,4,1215.43,Sud,C. Gallo
+133,2024-10-23,Sony WH-1000XM5,Accessori,3,188.69,Sud,F. Marino
+1190,2024-10-23,MacBook Pro 14,Laptop,3,1629.27,Estero,L. Bianchi
+535,2024-10-24,Apple AirPods Pro,Accessori,1,92.93,Nord,E. Greco
+975,2024-10-24,Lenovo ThinkPad X1,Laptop,1,2324.22,Sud,M. Rossi
+588,2024-10-25,Huawei MatePad Pro,Tablet,2,973.24,Estero,C. Gallo
+158,2024-10-26,Sony Xperia 1 V,Smartphone,4,518.18,Nord,M. Rossi
+1038,2024-10-26,ViewSonic VP2768a,Monitor,2,1137.73,Nord,L. Bianchi
+353,2024-10-27,Microsoft Surface Laptop 5,Laptop,2,1675.25,Nord,A. Ferrari
+1092,2024-10-27,ViewSonic VP2768a,Monitor,1,1016.44,Nord,A. Ferrari
+508,2024-10-28,iPad Pro 12.9,Tablet,4,861.68,Nord,S. Ricci
+596,2024-10-28,Amazon Fire HD 10,Tablet,1,1023.91,Nord,D. Bruno
+631,2024-10-28,Dell UltraSharp 27,Monitor,1,725.07,Nord,F. Marino
+1012,2024-10-29,Samsung T7 SSD,Accessori,2,127.09,Nord,P. Conti
+643,2024-10-30,Acer Swift 5,Laptop,1,2758.75,Nord,A. Ferrari
+987,2024-10-30,MacBook Pro 14,Laptop,3,894.22,Nord,M. Rossi
+519,2024-10-31,Nothing Phone 2,Smartphone,1,1005.47,Nord,S. Ricci
+873,2024-10-31,Keychron K2 Keyboard,Accessori,3,305.05,Sud,E. Greco
+1051,2024-10-31,Dell UltraSharp 27,Monitor,1,1078.83,Nord,A. Ferrari
+1078,2024-10-31,Dell UltraSharp 27,Monitor,4,872.36,Estero,F. Marino
+59,2024-11-01,Sony Xperia 1 V,Smartphone,2,879.03,Estero,L. Bianchi
+104,2024-11-01,iPhone 15 Pro,Smartphone,3,724.87,Sud,S. Ricci
+187,2024-11-01,MacBook Pro 14,Laptop,1,2458.76,Nord,L. Bianchi
+229,2024-11-01,Huawei MatePad Pro,Tablet,1,540.94,Nord,E. Greco
+748,2024-11-01,Dell XPS 15,Laptop,5,1463.05,Nord,G. Colombo
+848,2024-11-01,Xiaomi 14 Pro,Smartphone,1,888.74,Nord,E. Greco
+322,2024-11-02,LG UltraWide 34,Monitor,1,291.02,Sud,C. Gallo
+654,2024-11-02,Razer DeathAdder V3,Accessori,1,21.08,Centro,M. Rossi
+666,2024-11-02,Huawei MatePad Pro,Tablet,1,468.48,Nord,G. Colombo
+973,2024-11-02,BenQ PD3220U,Monitor,1,663.27,Nord,D. Bruno
+574,2024-11-03,Sony Xperia 1 V,Smartphone,1,896.79,Nord,G. Colombo
+646,2024-11-03,ASUS ZenBook 14,Laptop,3,1199.15,Centro,S. Ricci
+1174,2024-11-03,Samsung Galaxy S24,Smartphone,3,1292.06,Estero,L. Bianchi
+369,2024-11-04,Anker PowerBank 26800,Accessori,1,86.5,Sud,F. Marino
+484,2024-11-04,Nothing Phone 2,Smartphone,4,641.98,Sud,D. Bruno
+584,2024-11-04,ViewSonic VP2768a,Monitor,1,1049.92,Sud,F. Marino
+514,2024-11-05,Samsung Galaxy Tab S9,Tablet,1,1212.43,Sud,D. Bruno
+572,2024-11-05,Belkin USB-C Hub,Accessori,3,232.69,Centro,D. Bruno
+1114,2024-11-05,ViewSonic VP2768a,Monitor,1,1147.95,Centro,L. Bianchi
+24,2024-11-06,Samsung Galaxy S24,Smartphone,4,1229.79,Centro,S. Ricci
+150,2024-11-06,Dell UltraSharp 27,Monitor,2,467.61,Estero,G. Colombo
+582,2024-11-06,Razer DeathAdder V3,Accessori,1,250.42,Centro,G. Colombo
+20,2024-11-07,Lenovo ThinkPad X1,Laptop,2,1985.63,Centro,C. Gallo
+746,2024-11-07,ASUS ZenBook 14,Laptop,1,2483.56,Estero,S. Ricci
+69,2024-11-08,Apple AirPods Pro,Accessori,1,355.73,Sud,E. Greco
+287,2024-11-08,Samsung Galaxy S24,Smartphone,1,727.35,Estero,S. Ricci
+302,2024-11-08,Razer DeathAdder V3,Accessori,3,214.81,Nord,L. Bianchi
+815,2024-11-08,Lenovo ThinkPad X1,Laptop,5,802.48,Nord,L. Bianchi
+913,2024-11-08,BenQ PD3220U,Monitor,1,723.89,Estero,S. Ricci
+1169,2024-11-08,Microsoft Surface Pro 9,Tablet,3,1244.41,Centro,D. Bruno
+800,2024-11-09,Razer DeathAdder V3,Accessori,2,35.68,Nord,F. Marino
+260,2024-11-10,Amazon Fire HD 10,Tablet,2,890.81,Sud,A. Ferrari
+321,2024-11-10,LG UltraWide 34,Monitor,1,312.93,Sud,D. Bruno
+391,2024-11-10,Huawei MatePad Pro,Tablet,1,416.86,Nord,A. Ferrari
+680,2024-11-10,Microsoft Surface Laptop 5,Laptop,1,891.98,Sud,P. Conti
+1027,2024-11-10,Razer DeathAdder V3,Accessori,4,295.11,Nord,G. Colombo
+1182,2024-11-10,Xiaomi 14 Pro,Smartphone,3,401.15,Sud,M. Rossi
+163,2024-11-11,Google Pixel 8,Smartphone,1,806.58,Sud,G. Colombo
+268,2024-11-11,Nothing Phone 2,Smartphone,3,1293.83,Estero,F. Marino
+432,2024-11-11,MacBook Pro 14,Laptop,1,1923.87,Nord,A. Ferrari
+740,2024-11-11,iPhone 15 Pro,Smartphone,2,1316.9,Nord,G. Colombo
+819,2024-11-11,Keychron K2 Keyboard,Accessori,1,335.85,Estero,D. Bruno
+195,2024-11-12,Sony Xperia 1 V,Smartphone,3,495.94,Estero,G. Colombo
+359,2024-11-12,Samsung Galaxy S24,Smartphone,2,489.24,Nord,A. Ferrari
+702,2024-11-12,Acer Swift 5,Laptop,4,1656.66,Nord,S. Ricci
+915,2024-11-12,Nothing Phone 2,Smartphone,5,957.29,Sud,G. Colombo
+159,2024-11-13,Samsung T7 SSD,Accessori,3,103.12,Nord,D. Bruno
+733,2024-11-13,Acer Swift 5,Laptop,1,2926.76,Estero,G. Colombo
+87,2024-11-14,Dell XPS 15,Laptop,1,1050.66,Estero,D. Bruno
+1105,2024-11-14,Samsung T7 SSD,Accessori,1,184.77,Nord,G. Colombo
+62,2024-11-15,Nothing Phone 2,Smartphone,1,1389.05,Sud,E. Greco
+869,2024-11-15,HP Spectre x360,Laptop,1,1911.31,Estero,S. Ricci
+112,2024-11-16,Acer Swift 5,Laptop,1,1326.7,Sud,A. Ferrari
+326,2024-11-16,BenQ PD3220U,Monitor,1,1172.68,Estero,E. Greco
+726,2024-11-16,Lenovo ThinkPad X1,Laptop,2,2341.92,Centro,A. Ferrari
+1054,2024-11-16,MacBook Pro 14,Laptop,5,1235.19,Centro,A. Ferrari
+1187,2024-11-16,iPad Pro 12.9,Tablet,1,1107.06,Sud,F. Marino
+152,2024-11-17,Acer Swift 5,Laptop,2,1478.65,Sud,P. Conti
+422,2024-11-17,ASUS ProArt 32,Monitor,2,669.26,Nord,L. Bianchi
+431,2024-11-17,ASUS ProArt 32,Monitor,1,631.16,Centro,C. Gallo
+505,2024-11-17,ASUS ZenBook 14,Laptop,1,2802.77,Estero,L. Bianchi
+935,2024-11-17,Acer Swift 5,Laptop,1,870.97,Sud,S. Ricci
+1050,2024-11-17,Xiaomi 14 Pro,Smartphone,1,572.6,Sud,A. Ferrari
+386,2024-11-18,Acer Swift 5,Laptop,2,1669.28,Centro,G. Colombo
+898,2024-11-18,ASUS ProArt 32,Monitor,1,850.15,Centro,A. Ferrari
+1101,2024-11-18,Razer DeathAdder V3,Accessori,5,341.47,Centro,P. Conti
+629,2024-11-19,ASUS ZenBook 14,Laptop,2,2491.24,Nord,M. Rossi
+910,2024-11-19,Samsung Galaxy Tab S9,Tablet,1,785.97,Nord,A. Ferrari
+151,2024-11-21,Lenovo ThinkPad X1,Laptop,2,2385.04,Centro,A. Ferrari
+106,2024-11-22,Sony WH-1000XM5,Accessori,1,23.66,Nord,D. Bruno
+293,2024-11-22,MacBook Pro 14,Laptop,1,2377.19,Nord,A. Ferrari
+1,2024-11-23,Acer Swift 5,Laptop,1,1290.06,Centro,C. Gallo
+147,2024-11-23,Belkin USB-C Hub,Accessori,1,133.81,Estero,D. Bruno
+739,2024-11-23,ASUS ZenBook 14,Laptop,2,2757.95,Estero,M. Rossi
+832,2024-11-23,Samsung T7 SSD,Accessori,1,127.9,Sud,D. Bruno
+971,2024-11-23,Sony WH-1000XM5,Accessori,1,272.05,Nord,A. Ferrari
+977,2024-11-23,Anker PowerBank 26800,Accessori,2,88.63,Nord,A. Ferrari
+166,2024-11-24,iPad Pro 12.9,Tablet,1,632.51,Estero,P. Conti
+1049,2024-11-24,Huawei MatePad Pro,Tablet,1,940.1,Nord,G. Colombo
+13,2024-11-25,Google Pixel 8,Smartphone,1,1218.49,Sud,P. Conti
+83,2024-11-25,Nothing Phone 2,Smartphone,1,454.31,Sud,G. Colombo
+900,2024-11-25,Xiaomi 14 Pro,Smartphone,4,1291.96,Estero,M. Rossi
+378,2024-11-26,ASUS ProArt 32,Monitor,4,564.02,Centro,L. Bianchi
+698,2024-11-26,OnePlus 12,Smartphone,2,1431.65,Centro,C. Gallo
+850,2024-11-26,LG UltraWide 34,Monitor,1,380.97,Sud,M. Rossi
+947,2024-11-26,Dell XPS 15,Laptop,1,2716.95,Nord,C. Gallo
+948,2024-11-26,Xiaomi 14 Pro,Smartphone,1,1109.66,Nord,P. Conti
+129,2024-11-27,Sony WH-1000XM5,Accessori,4,129.91,Centro,E. Greco
+610,2024-11-27,Apple AirPods Pro,Accessori,2,77.43,Sud,F. Marino
+1086,2024-11-27,Samsung Odyssey G7,Monitor,4,749.91,Centro,L. Bianchi
+335,2024-11-28,Google Pixel 8,Smartphone,1,1370.09,Sud,D. Bruno
+481,2024-11-28,Sony Xperia 1 V,Smartphone,4,1161.92,Estero,F. Marino
+561,2024-11-28,Keychron K2 Keyboard,Accessori,1,283.54,Nord,A. Ferrari
+1128,2024-11-28,Samsung Galaxy S24,Smartphone,3,491.71,Sud,E. Greco
+295,2024-11-29,Lenovo ThinkPad X1,Laptop,1,2219.98,Estero,L. Bianchi
+296,2024-11-29,Amazon Fire HD 10,Tablet,2,1149.33,Nord,A. Ferrari
+571,2024-11-30,HP Spectre x360,Laptop,1,2024.69,Nord,L. Bianchi
+780,2024-11-30,ASUS ZenBook 14,Laptop,2,1244.08,Nord,C. Gallo
+281,2024-12-01,BenQ PD3220U,Monitor,2,934.33,Sud,A. Ferrari
+406,2024-12-01,Microsoft Surface Laptop 5,Laptop,1,1120.74,Nord,G. Colombo
+533,2024-12-01,Lenovo ThinkPad X1,Laptop,1,2716.15,Sud,F. Marino
+667,2024-12-01,Dell XPS 15,Laptop,1,1406.06,Sud,E. Greco
+1070,2024-12-02,Lenovo Tab P12 Pro,Tablet,1,447.62,Nord,M. Rossi
+1095,2024-12-02,Sony WH-1000XM5,Accessori,1,327.99,Centro,E. Greco
+1107,2024-12-02,Google Pixel 8,Smartphone,2,828.41,Sud,F. Marino
+67,2024-12-03,ASUS ZenBook 14,Laptop,2,2161.37,Nord,G. Colombo
+149,2024-12-03,iPhone 15 Pro,Smartphone,2,1153.38,Centro,M. Rossi
+261,2024-12-03,Amazon Fire HD 10,Tablet,1,1222.93,Nord,M. Rossi
+1009,2024-12-03,Belkin USB-C Hub,Accessori,3,81.37,Sud,S. Ricci
+1033,2024-12-03,Huawei MatePad Pro,Tablet,3,1262.79,Sud,M. Rossi
+115,2024-12-04,Anker PowerBank 26800,Accessori,1,225.93,Centro,S. Ricci
+600,2024-12-04,Nothing Phone 2,Smartphone,2,792.89,Centro,F. Marino
+641,2024-12-04,Microsoft Surface Laptop 5,Laptop,1,1048.35,Centro,D. Bruno
+45,2024-12-05,Dell XPS 15,Laptop,1,2756.37,Centro,A. Ferrari
+847,2024-12-05,ViewSonic VP2768a,Monitor,4,794.48,Sud,P. Conti
+949,2024-12-06,BenQ PD3220U,Monitor,1,537.88,Nord,S. Ricci
+807,2024-12-07,Amazon Fire HD 10,Tablet,1,1219.38,Nord,E. Greco
+958,2024-12-07,ASUS ZenBook 14,Laptop,2,2828.04,Nord,L. Bianchi
+1148,2024-12-07,Nothing Phone 2,Smartphone,2,497.25,Centro,P. Conti
+566,2024-12-08,Apple AirPods Pro,Accessori,1,295.13,Sud,E. Greco
+212,2024-12-09,ViewSonic VP2768a,Monitor,5,1115.83,Nord,E. Greco
+244,2024-12-09,Microsoft Surface Pro 9,Tablet,1,1048.9,Nord,M. Rossi
+332,2024-12-09,Lenovo Tab P12 Pro,Tablet,1,1206.03,Nord,M. Rossi
+833,2024-12-09,Dell XPS 15,Laptop,1,1050.81,Estero,C. Gallo
+1025,2024-12-09,Samsung Odyssey G7,Monitor,3,845.45,Sud,A. Ferrari
+1065,2024-12-09,Xiaomi 14 Pro,Smartphone,1,596.31,Nord,D. Bruno
+30,2024-12-10,ViewSonic VP2768a,Monitor,1,631.49,Nord,L. Bianchi
+68,2024-12-10,Nothing Phone 2,Smartphone,1,425.87,Nord,D. Bruno
+880,2024-12-10,Samsung Galaxy Tab S9,Tablet,1,976.72,Estero,F. Marino
+998,2024-12-10,HP Spectre x360,Laptop,1,2287.34,Nord,E. Greco
+1162,2024-12-11,Microsoft Surface Laptop 5,Laptop,2,2526.47,Nord,E. Greco
+64,2024-12-12,Samsung Odyssey G7,Monitor,2,534.9,Sud,M. Rossi
+407,2024-12-12,Samsung Galaxy S24,Smartphone,2,694.59,Sud,D. Bruno
+542,2024-12-12,Acer Swift 5,Laptop,1,2324.75,Nord,A. Ferrari
+1059,2024-12-12,Dell XPS 15,Laptop,1,1120.07,Nord,S. Ricci
+1111,2024-12-12,Microsoft Surface Laptop 5,Laptop,3,1906.65,Estero,F. Marino
+405,2024-12-13,Keychron K2 Keyboard,Accessori,4,317.56,Estero,S. Ricci
+626,2024-12-13,ASUS ProArt 32,Monitor,1,589.8,Nord,C. Gallo
+651,2024-12-13,Amazon Fire HD 10,Tablet,1,1173.82,Centro,E. Greco
+1005,2024-12-13,Google Pixel 8,Smartphone,2,504.97,Nord,C. Gallo
+1103,2024-12-13,Sony WH-1000XM5,Accessori,1,42.07,Nord,P. Conti
+17,2024-12-14,ViewSonic VP2768a,Monitor,3,962.33,Centro,F. Marino
+309,2024-12-14,LG UltraWide 34,Monitor,1,750.76,Sud,P. Conti
+941,2024-12-14,iPhone 15 Pro,Smartphone,1,778.75,Sud,C. Gallo
+1176,2024-12-14,Samsung T7 SSD,Accessori,1,329.19,Centro,G. Colombo
+251,2024-12-15,Samsung T7 SSD,Accessori,2,288.63,Sud,S. Ricci
+317,2024-12-15,Keychron K2 Keyboard,Accessori,2,151.15,Nord,C. Gallo
+429,2024-12-15,HP Spectre x360,Laptop,4,2493.81,Nord,L. Bianchi
+1122,2024-12-15,iPhone 15 Pro,Smartphone,1,1246.17,Centro,C. Gallo
+352,2024-12-16,Logitech MX Master 3,Accessori,1,342.16,Nord,G. Colombo
+609,2024-12-16,iPhone 15 Pro,Smartphone,1,1310.62,Estero,E. Greco
+840,2024-12-16,Lenovo Tab P12 Pro,Tablet,1,1246.45,Nord,P. Conti
+865,2024-12-16,Amazon Fire HD 10,Tablet,1,351.77,Nord,M. Rossi
+882,2024-12-16,Samsung Galaxy S24,Smartphone,2,676.09,Nord,P. Conti
+1088,2024-12-16,Anker PowerBank 26800,Accessori,1,131.28,Nord,L. Bianchi
+61,2024-12-17,ViewSonic VP2768a,Monitor,2,436.18,Sud,F. Marino
+462,2024-12-17,Huawei MatePad Pro,Tablet,1,885.12,Estero,L. Bianchi
+586,2024-12-17,Sony Xperia 1 V,Smartphone,1,1180.44,Estero,A. Ferrari
+996,2024-12-17,Sony WH-1000XM5,Accessori,1,173.77,Estero,E. Greco
+1052,2024-12-17,Microsoft Surface Pro 9,Tablet,2,497.66,Sud,A. Ferrari
+520,2024-12-18,MacBook Pro 14,Laptop,1,1157.4,Sud,G. Colombo
+985,2024-12-18,Dell XPS 15,Laptop,1,2957.44,Sud,L. Bianchi
+103,2024-12-19,Dell XPS 15,Laptop,2,1407.3,Sud,C. Gallo
+425,2024-12-19,Microsoft Surface Laptop 5,Laptop,2,1462.63,Sud,C. Gallo
+1186,2024-12-19,iPhone 15 Pro,Smartphone,3,615.56,Nord,L. Bianchi
+139,2024-12-20,iPhone 15 Pro,Smartphone,3,1336.58,Estero,E. Greco
+240,2024-12-20,Nothing Phone 2,Smartphone,1,1280.26,Centro,L. Bianchi
+305,2024-12-20,Acer Swift 5,Laptop,1,1473.97,Sud,C. Gallo
+487,2024-12-20,Lenovo ThinkPad X1,Laptop,2,2383.91,Nord,D. Bruno
+912,2024-12-20,Dell XPS 15,Laptop,2,1949.79,Sud,A. Ferrari
+1171,2024-12-20,MacBook Pro 14,Laptop,2,808.41,Nord,A. Ferrari
+712,2024-12-21,Dell UltraSharp 27,Monitor,2,754.35,Nord,G. Colombo
+769,2024-12-21,LG UltraWide 34,Monitor,1,1109.74,Sud,S. Ricci
+811,2024-12-21,Samsung T7 SSD,Accessori,1,218.37,Centro,P. Conti
+846,2024-12-21,Lenovo Tab P12 Pro,Tablet,2,641.2,Centro,A. Ferrari
+974,2024-12-21,Samsung T7 SSD,Accessori,1,237.6,Estero,A. Ferrari
+91,2024-12-22,ViewSonic VP2768a,Monitor,2,364.0,Estero,M. Rossi
+226,2024-12-22,Sony WH-1000XM5,Accessori,1,21.0,Nord,S. Ricci
+235,2024-12-22,Samsung Galaxy S24,Smartphone,3,468.41,Centro,D. Bruno
+717,2024-12-22,Dell UltraSharp 27,Monitor,1,962.04,Nord,S. Ricci
+909,2024-12-22,Samsung Galaxy S24,Smartphone,1,1417.24,Nord,L. Bianchi
+684,2024-12-23,Microsoft Surface Pro 9,Tablet,2,310.82,Nord,P. Conti
+936,2024-12-23,Anker PowerBank 26800,Accessori,2,49.76,Estero,M. Rossi
+1168,2024-12-23,Dell XPS 15,Laptop,2,2996.41,Estero,G. Colombo
+88,2024-12-24,Google Pixel 8,Smartphone,1,1066.97,Centro,L. Bianchi
+160,2024-12-24,OnePlus 12,Smartphone,1,448.88,Nord,D. Bruno
+507,2024-12-24,Amazon Fire HD 10,Tablet,2,411.52,Nord,P. Conti
+700,2024-12-24,Samsung Odyssey G7,Monitor,1,346.86,Nord,D. Bruno
+892,2024-12-24,OnePlus 12,Smartphone,2,965.92,Estero,D. Bruno
+114,2024-12-25,Apple AirPods Pro,Accessori,2,370.09,Centro,P. Conti
+576,2024-12-25,Dell XPS 15,Laptop,1,2607.05,Centro,E. Greco
+940,2024-12-25,Acer Swift 5,Laptop,2,1504.02,Estero,C. Gallo
+44,2024-12-26,Nothing Phone 2,Smartphone,2,407.61,Estero,S. Ricci
+306,2024-12-26,ViewSonic VP2768a,Monitor,1,1119.32,Nord,P. Conti
+334,2024-12-26,Dell XPS 15,Laptop,2,2505.13,Sud,C. Gallo
+417,2024-12-26,Dell XPS 15,Laptop,1,1090.94,Nord,D. Bruno
+458,2024-12-26,LG UltraWide 34,Monitor,1,1062.74,Nord,G. Colombo
+863,2024-12-26,Xiaomi 14 Pro,Smartphone,1,1158.55,Nord,C. Gallo
+933,2024-12-26,Xiaomi 14 Pro,Smartphone,2,425.85,Sud,A. Ferrari
+934,2024-12-26,Nothing Phone 2,Smartphone,3,1088.49,Centro,M. Rossi
+49,2024-12-27,iPhone 15 Pro,Smartphone,1,1438.56,Centro,A. Ferrari
+77,2024-12-27,HP Spectre x360,Laptop,1,1992.74,Sud,G. Colombo
+285,2024-12-27,Dell XPS 15,Laptop,2,2994.87,Sud,E. Greco
+729,2024-12-27,Google Pixel 8,Smartphone,1,938.1,Sud,C. Gallo
+813,2024-12-27,Xiaomi 14 Pro,Smartphone,3,684.63,Sud,P. Conti
+825,2024-12-27,Logitech MX Master 3,Accessori,1,51.98,Estero,F. Marino
+486,2024-12-28,ViewSonic VP2768a,Monitor,3,673.3,Nord,G. Colombo
+884,2024-12-28,Apple AirPods Pro,Accessori,3,68.36,Centro,P. Conti
+1062,2024-12-28,Xiaomi 14 Pro,Smartphone,1,503.81,Nord,F. Marino
+1117,2024-12-28,Xiaomi 14 Pro,Smartphone,1,1356.54,Nord,F. Marino
+1064,2024-12-29,LG UltraWide 34,Monitor,1,728.31,Sud,E. Greco
+439,2024-12-30,Apple AirPods Pro,Accessori,1,213.1,Nord,P. Conti
+523,2024-12-30,Belkin USB-C Hub,Accessori,1,162.06,Nord,S. Ricci
+585,2024-12-30,BenQ PD3220U,Monitor,2,439.84,Centro,S. Ricci
+856,2024-12-30,OnePlus 12,Smartphone,1,631.34,Nord,A. Ferrari
+1137,2024-12-30,OnePlus 12,Smartphone,1,467.41,Estero,D. Bruno

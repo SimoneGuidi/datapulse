@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DataPulse — Sales Dashboard</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.2/dist/chart.umd.min.js"></script>
+  <style>
+    /* ============================================================
+       DESIGN SYSTEM — Tema Dark
+       - Background principale : #0a0a0f
+       - Card surface          : #13131f
+       - Accent primario       : #3b82f6  (blu)
+       - Accent secondario     : #6366f1  (indigo)
+       - Testo primario        : #f1f5f9
+       - Testo secondario      : #94a3b8
+    ============================================================ */
+    :root {
+      --bg-main:    #0a0a0f;
+      --bg-card:    #13131f;
+      --bg-card2:   #1a1a2e;
+      --accent:     #3b82f6;
+      --accent2:    #6366f1;
+      --accent3:    #22d3ee;
+      --text-main:  #f1f5f9;
+      --text-muted: #94a3b8;
+      --border:     #1e293b;
+      --success:    #22c55e;
+      --warning:    #f59e0b;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg-main);
+      color: var(--text-main);
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      min-height: 100vh;
+    }
+
+    /* ---- Header ---- */
+    header {
+      background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 1.25rem 2rem;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    header .logo {
+      width: 36px; height: 36px;
+      background: var(--accent);
+      border-radius: 8px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.2rem;
+    }
+
+    header h1 {
+      font-size: 1.4rem;
+      font-weight: 700;
+      background: linear-gradient(90deg, var(--accent), var(--accent3));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    header .subtitle {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-left: auto;
+    }
+
+    /* ---- Layout principale ---- */
+    main { padding: 2rem; max-width: 1400px; margin: 0 auto; }
+
+    /* ---- Stato pipeline non pronta ---- */
+    #pipeline-waiting {
+      display: none;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--warning);
+      border-radius: 12px;
+      padding: 2rem;
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    #pipeline-waiting .icon { font-size: 2.5rem; margin-bottom: 0.75rem; }
+    #pipeline-waiting h2 { color: var(--warning); margin-bottom: 0.5rem; }
+    #pipeline-waiting p { color: var(--text-muted); }
+    #pipeline-waiting code {
+      background: var(--bg-card2);
+      padding: 0.25rem 0.5rem;
+      border-radius: 4px;
+      font-family: monospace;
+      color: var(--accent3);
+    }
+
+    /* ---- KPI Summary Bar ---- */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    .kpi-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      opacity: 0;
+      animation: fadeIn 0.5s ease forwards;
+    }
+
+    .kpi-card:nth-child(1) { animation-delay: 0.1s; }
+    .kpi-card:nth-child(2) { animation-delay: 0.2s; }
+    .kpi-card:nth-child(3) { animation-delay: 0.3s; }
+    .kpi-card:nth-child(4) { animation-delay: 0.4s; }
+    .kpi-card:nth-child(5) { animation-delay: 0.5s; }
+    .kpi-card:nth-child(6) { animation-delay: 0.6s; }
+
+    .kpi-icon {
+      width: 48px; height: 48px;
+      border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.4rem;
+      flex-shrink: 0;
+    }
+
+    .kpi-icon.blue   { background: rgba(59, 130, 246, 0.15); }
+    .kpi-icon.indigo { background: rgba(99, 102, 241, 0.15); }
+    .kpi-icon.cyan   { background: rgba(34, 211, 238, 0.15); }
+    .kpi-icon.green  { background: rgba(34, 197, 94, 0.15); }
+    .kpi-icon.orange { background: rgba(249, 115, 22, 0.15); }
+    .kpi-icon.purple { background: rgba(168, 85, 247, 0.15); }
+
+    .kpi-info { flex: 1; }
+    .kpi-label { font-size: 0.75rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.05em; }
+    .kpi-value { font-size: 1.3rem; font-weight: 700; color: var(--text-main); margin-top: 0.2rem; }
+    .kpi-sub   { font-size: 0.75rem; color: var(--text-muted); margin-top: 0.15rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+    /* ---- Griglia grafici ---- */
+    .charts-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .chart-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      opacity: 0;
+      animation: fadeIn 0.6s ease forwards;
+    }
+
+    .chart-card.full-width { grid-column: 1 / -1; }
+    .chart-card:nth-child(1) { animation-delay: 0.3s; }
+    .chart-card:nth-child(2) { animation-delay: 0.4s; }
+    .chart-card:nth-child(3) { animation-delay: 0.5s; }
+
+    .chart-title {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 1.25rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .chart-title::before {
+      content: '';
+      width: 3px; height: 14px;
+      background: var(--accent);
+      border-radius: 2px;
+    }
+
+    /* ---- Tabella Top Products ---- */
+    .table-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+      opacity: 0;
+      animation: fadeIn 0.6s ease 0.6s forwards;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    thead th {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      text-align: left;
+      padding: 0.6rem 0.75rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    tbody tr {
+      border-bottom: 1px solid rgba(30, 41, 59, 0.5);
+      transition: background 0.15s;
+    }
+
+    tbody tr:hover { background: rgba(59, 130, 246, 0.05); }
+    tbody tr:last-child { border-bottom: none; }
+
+    tbody td {
+      padding: 0.75rem;
+      font-size: 0.88rem;
+      color: var(--text-main);
+    }
+
+    .rank-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px; height: 24px;
+      border-radius: 6px;
+      font-size: 0.75rem;
+      font-weight: 700;
+    }
+
+    .rank-1 { background: rgba(251, 191, 36, 0.2); color: #fbbf24; }
+    .rank-2 { background: rgba(156, 163, 175, 0.2); color: #9ca3af; }
+    .rank-3 { background: rgba(180, 83, 9, 0.2); color: #b45309; }
+    .rank-n { background: rgba(30, 41, 59, 0.8); color: var(--text-muted); }
+
+    .category-pill {
+      display: inline-flex;
+      padding: 0.2rem 0.6rem;
+      border-radius: 20px;
+      font-size: 0.72rem;
+      font-weight: 600;
+    }
+
+    .pill-Laptop     { background: rgba(59, 130, 246, 0.15); color: #60a5fa; }
+    .pill-Smartphone { background: rgba(99, 102, 241, 0.15); color: #818cf8; }
+    .pill-Tablet     { background: rgba(34, 211, 238, 0.15); color: #22d3ee; }
+    .pill-Monitor    { background: rgba(34, 197, 94, 0.15); color: #4ade80; }
+    .pill-Accessori  { background: rgba(249, 115, 22, 0.15); color: #fb923c; }
+
+    .revenue-cell { font-weight: 600; color: var(--success); }
+
+    /* ---- Footer ---- */
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      color: var(--text-muted);
+      font-size: 0.78rem;
+      border-top: 1px solid var(--border);
+    }
+
+    /* ---- Animazione ---- */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(12px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ---- Responsive ---- */
+    @media (max-width: 768px) {
+      main { padding: 1rem; }
+      .charts-grid { grid-template-columns: 1fr; }
+      .chart-card.full-width { grid-column: 1; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">⚡</div>
+  <h1>DataPulse</h1>
+  <span class="subtitle">Sales Analytics Pipeline &mdash; FY 2024</span>
+</header>
+
+<main>
+  <!-- Messaggio pipeline non pronta -->
+  <div id="pipeline-waiting">
+    <div class="icon">⏳</div>
+    <h2>Pipeline non ancora eseguita</h2>
+    <p id="waiting-message">Avvia il processore Spark per generare i dati:</p>
+    <p style="margin-top:0.75rem;">
+      <code>docker-compose up spark-processor</code>
+    </p>
+  </div>
+
+  <!-- Contenitore principale (nascosto finché i dati non arrivano) -->
+  <div id="dashboard" style="display:none">
+
+    <!-- KPI Summary Bar -->
+    <div class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-icon blue">💰</div>
+        <div class="kpi-info">
+          <div class="kpi-label">Fatturato Totale</div>
+          <div class="kpi-value" id="kpi-revenue">—</div>
+        </div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-icon indigo">📦</div>
+        <div class="kpi-info">
+          <div class="kpi-label">Ordini Totali</div>
+          <div class="kpi-value" id="kpi-orders">—</div>
+        </div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-icon cyan">📊</div>
+        <div class="kpi-info">
+          <div class="kpi-label">Media per Ordine</div>
+          <div class="kpi-value" id="kpi-avg">—</div>
+        </div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-icon green">🏆</div>
+        <div class="kpi-info">
+          <div class="kpi-label">Prodotto Top</div>
+          <div class="kpi-value kpi-sub" id="kpi-top-product">—</div>
+        </div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-icon orange">🌍</div>
+        <div class="kpi-info">
+          <div class="kpi-label">Regione Top</div>
+          <div class="kpi-value" id="kpi-top-region">—</div>
+        </div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-icon purple">📅</div>
+        <div class="kpi-info">
+          <div class="kpi-label">Mese Migliore</div>
+          <div class="kpi-value" id="kpi-best-month">—</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Grafici riga 1: Barre categoria + Donut regione -->
+    <div class="charts-grid">
+      <div class="chart-card">
+        <div class="chart-title">Fatturato per Categoria</div>
+        <canvas id="chartCategory" height="260"></canvas>
+      </div>
+      <div class="chart-card">
+        <div class="chart-title">Distribuzione per Regione</div>
+        <canvas id="chartRegion" height="260"></canvas>
+      </div>
+    </div>
+
+    <!-- Grafico riga 2: Linea mensile (full width) -->
+    <div class="charts-grid">
+      <div class="chart-card full-width">
+        <div class="chart-title">Andamento Fatturato Mensile 2024</div>
+        <canvas id="chartMonth" height="160"></canvas>
+      </div>
+    </div>
+
+    <!-- Tabella Top 10 Prodotti -->
+    <div class="table-card">
+      <div class="chart-title">Top 10 Prodotti per Fatturato</div>
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Prodotto</th>
+            <th>Categoria</th>
+            <th>Ordini</th>
+            <th>Q.tà Venduta</th>
+            <th>Fatturato</th>
+          </tr>
+        </thead>
+        <tbody id="top-products-body"></tbody>
+      </table>
+    </div>
+
+  </div><!-- /dashboard -->
+</main>
+
+<footer>
+  DataPulse &mdash; Apache Spark 3.5 + Flask + Chart.js &mdash; Dataset FY 2024
+</footer>
+
+<script>
+// ============================================================
+// DataPulse Dashboard — Frontend JavaScript
+//
+// Fetcha i dati aggregati da /api/data, popolata i KPI
+// e istanzia i grafici Chart.js con animazioni fade-in.
+// ============================================================
+
+// Palette colori coordinata con il tema dark
+const COLORS = {
+  blue:   '#3b82f6',
+  indigo: '#6366f1',
+  cyan:   '#22d3ee',
+  green:  '#22c55e',
+  orange: '#f97316',
+  purple: '#a855f7',
+  yellow: '#eab308',
+  pink:   '#ec4899',
+};
+
+const CHART_COLORS  = Object.values(COLORS);
+const GRID_COLOR    = 'rgba(30, 41, 59, 0.8)';
+const TICK_COLOR    = '#64748b';
+
+// Opzioni comuni per tutti i grafici
+Chart.defaults.color = TICK_COLOR;
+Chart.defaults.font.family = "'Segoe UI', system-ui, sans-serif";
+
+/**
+ * Formatta un numero come valuta EUR con separatori italiani.
+ * @param {number} value
+ * @returns {string}  es. "€ 1.234.567,89"
+ */
+function formatEuro(value) {
+  return new Intl.NumberFormat('it-IT', {
+    style: 'currency', currency: 'EUR', maximumFractionDigits: 0
+  }).format(value);
+}
+
+/**
+ * Converte "2024-03" → "Mar 2024" per i label del grafico mensile.
+ * @param {string} yyyymm
+ * @returns {string}
+ */
+function formatMonth(yyyymm) {
+  const [y, m] = yyyymm.split('-');
+  const months = ['Gen','Feb','Mar','Apr','Mag','Giu','Lug','Ago','Set','Ott','Nov','Dic'];
+  return `${months[parseInt(m, 10) - 1]} ${y}`;
+}
+
+/**
+ * Crea un grafico a barre orizzontali per il fatturato per categoria.
+ */
+function renderCategoryChart(data) {
+  const labels   = data.map(d => d.category);
+  const revenues = data.map(d => d.total_revenue);
+
+  new Chart(document.getElementById('chartCategory'), {
+    type: 'bar',
+    data: {
+      labels,
+      datasets: [{
+        label: 'Fatturato (€)',
+        data: revenues,
+        backgroundColor: CHART_COLORS.slice(0, labels.length).map(c => c + 'cc'),
+        borderColor:     CHART_COLORS.slice(0, labels.length),
+        borderWidth: 1,
+        borderRadius: 6,
+        borderSkipped: false,
+      }]
+    },
+    options: {
+      indexAxis: 'y',     // barre orizzontali
+      responsive: true,
+      plugins: {
+        legend: { display: false },
+        tooltip: {
+          callbacks: {
+            label: ctx => ` ${formatEuro(ctx.parsed.x)}`
+          }
+        }
+      },
+      scales: {
+        x: {
+          grid: { color: GRID_COLOR },
+          ticks: { callback: v => '€' + (v/1000).toFixed(0) + 'k' }
+        },
+        y: { grid: { display: false } }
+      }
+    }
+  });
+}
+
+/**
+ * Crea il grafico a linea per l'andamento mensile del fatturato.
+ */
+function renderMonthChart(data) {
+  const labels   = data.map(d => formatMonth(d.month));
+  const revenues = data.map(d => d.total_revenue);
+
+  new Chart(document.getElementById('chartMonth'), {
+    type: 'line',
+    data: {
+      labels,
+      datasets: [{
+        label: 'Fatturato mensile (€)',
+        data: revenues,
+        borderColor: COLORS.blue,
+        backgroundColor: 'rgba(59, 130, 246, 0.08)',
+        pointBackgroundColor: COLORS.blue,
+        pointBorderColor: '#0a0a0f',
+        pointBorderWidth: 2,
+        pointRadius: 4,
+        pointHoverRadius: 6,
+        fill: true,
+        tension: 0.4,    // curva smooth
+      }]
+    },
+    options: {
+      responsive: true,
+      plugins: {
+        legend: { display: false },
+        tooltip: {
+          callbacks: {
+            label: ctx => ` ${formatEuro(ctx.parsed.y)}`
+          }
+        }
+      },
+      scales: {
+        x: { grid: { color: GRID_COLOR } },
+        y: {
+          grid: { color: GRID_COLOR },
+          ticks: { callback: v => '€' + (v/1000).toFixed(0) + 'k' }
+        }
+      }
+    }
+  });
+}
+
+/**
+ * Crea il grafico a donut per la distribuzione regionale.
+ */
+function renderRegionChart(data) {
+  const labels   = data.map(d => d.region);
+  const revenues = data.map(d => d.total_revenue);
+
+  new Chart(document.getElementById('chartRegion'), {
+    type: 'doughnut',
+    data: {
+      labels,
+      datasets: [{
+        data: revenues,
+        backgroundColor: [COLORS.blue, COLORS.indigo, COLORS.cyan, COLORS.purple].map(c => c + 'dd'),
+        borderColor: '#13131f',
+        borderWidth: 3,
+        hoverOffset: 8,
+      }]
+    },
+    options: {
+      responsive: true,
+      cutout: '65%',
+      plugins: {
+        legend: {
+          position: 'bottom',
+          labels: { padding: 16, boxWidth: 12, boxHeight: 12 }
+        },
+        tooltip: {
+          callbacks: {
+            label: ctx => ` ${ctx.label}: ${formatEuro(ctx.parsed)}`
+          }
+        }
+      }
+    }
+  });
+}
+
+/**
+ * Popola la tabella Top 10 prodotti.
+ */
+function renderTopTable(data) {
+  const tbody = document.getElementById('top-products-body');
+  tbody.innerHTML = data.map((p, i) => {
+    const rank = i < 3
+      ? `<span class="rank-badge rank-${i+1}">${i+1}</span>`
+      : `<span class="rank-badge rank-n">${i+1}</span>`;
+
+    return `
+      <tr>
+        <td>${rank}</td>
+        <td>${p.product}</td>
+        <td><span class="category-pill pill-${p.category}">${p.category}</span></td>
+        <td>${p.num_orders.toLocaleString('it-IT')}</td>
+        <td>${p.total_quantity.toLocaleString('it-IT')}</td>
+        <td class="revenue-cell">${formatEuro(p.total_revenue)}</td>
+      </tr>`;
+  }).join('');
+}
+
+/**
+ * Popola i KPI nella summary bar in cima alla dashboard.
+ */
+function renderKPIs(summary) {
+  document.getElementById('kpi-revenue').textContent     = formatEuro(summary.total_revenue);
+  document.getElementById('kpi-orders').textContent      = summary.total_orders.toLocaleString('it-IT');
+  document.getElementById('kpi-avg').textContent         = formatEuro(summary.avg_order_value);
+  document.getElementById('kpi-top-product').textContent = summary.top_product;
+  document.getElementById('kpi-top-region').textContent  = summary.top_region;
+  document.getElementById('kpi-best-month').textContent  = formatMonth(summary.best_month);
+}
+
+// ---- Fetch principale ----
+async function loadDashboard() {
+  try {
+    const res  = await fetch('/api/data');
+    const data = await res.json();
+
+    if (!data.pipeline_ready) {
+      // Spark non ha ancora processato i dati
+      document.getElementById('pipeline-waiting').style.display = 'block';
+      document.getElementById('waiting-message').textContent = data.message;
+      return;
+    }
+
+    // Tutto pronto: mostra la dashboard e popola i componenti
+    document.getElementById('dashboard').style.display = 'block';
+
+    renderKPIs(data.summary);
+    renderCategoryChart(data.revenue_by_category);
+    renderMonthChart(data.revenue_by_month);
+    renderRegionChart(data.revenue_by_region);
+    renderTopTable(data.top_products);
+
+  } catch (err) {
+    document.getElementById('pipeline-waiting').style.display = 'block';
+    document.getElementById('waiting-message').textContent =
+      'Errore connessione al server: ' + err.message;
+  }
+}
+
+// Avvia al caricamento della pagina
+loadDashboard();
+</script>
+</body>
+</html>
